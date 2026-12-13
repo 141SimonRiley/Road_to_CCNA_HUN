@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Ethernet Frame · ARP · ARP Request · ARP Reply · ARP Table · GNS3 · Ping · Wireshark packet capture · MAC Address Table · Clearing the MAC Address Table · Ethernet Frame review · Topics we covered
 
+> 🧪 **Lab:** [Day 6 Lab – Ethernet LAN Switching](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -331,3 +333,5 @@ flowchart LR
 - A MAC-tábla megtekintése: `show mac address-table`, törlése: `clear mac address-table dynamic`.
 
 > **Kapcsolódó későbbi tananyag:** Day 7–8 – IPv4 Addressing · Day 11 – Routing Fundamentals (default gateway, ARP más hálózat felé) · Day 16 – VLAN (VLAN = broadcast domain).
+
+> 🧪 **Gyakorold:** [Day 6 Lab – Ethernet LAN Switching](lab/LAB.md)

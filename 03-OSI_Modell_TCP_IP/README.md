@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Protocols and Standards · A bit of history · Who defines the standards? · Layered models · Analogies (letter, model, separation) · The TCP/IP model · Layer 1–5 · Encapsulation & decapsulation · Protocol data units · Adjacent-layer / Same-layer interaction · Separation of layers · The OSI model · Other versions · Review
 
+> 🧪 **Lab:** [Day 3 Lab – OSI Model](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -550,3 +552,5 @@ A **Wireshark** csomagelemzőben egy elkapott keret rétegenként jelenik meg, p
 - A szakmában és a vizsgán a „Layer X” kifejezés az **OSI-számozást** jelenti.
 
 > **Kapcsolódó későbbi tananyag:** Day 4 – Intro to the CLI · Ethernet LAN Switching (Day 5–6) · IPv4 Addressing (Day 7–) · TCP & UDP.
+
+> 🧪 **Gyakorold:** [Day 3 Lab – OSI Model](lab/LAB.md)

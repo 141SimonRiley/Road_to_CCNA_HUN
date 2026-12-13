@@ -19,14 +19,14 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 
 | Nap | Téma | Jegyzet | Lab |
 |---|---|:---:|:---:|
-| Day 1 | [Network Devices – Hálózati eszközök](01-Network-Devices/README.md) | ✅ | 🔜 |
+| Day 1 | [Network Devices – Hálózati eszközök](01-Network-Devices/README.md) | ✅ | [✅](01-Network-Devices/lab/LAB.md) |
 | Day 2 | [Interfaces and Cables – Interfészek és kábelek](02-Interfaces_and_Cables/README.md) | ✅ | [✅](02-Interfaces_and_Cables/lab/LAB.md) |
-| Day 3 | [OSI Model & TCP/IP Suite – OSI modell és TCP/IP](03-OSI_Modell_TCP_IP/README.md) | ✅ | 🔜 |
-| Day 4 | [Intro to the CLI – Bevezetés a parancssori felületbe](04-Intro_to_the_CLI/README.md) | ✅ | 🔜 |
+| Day 3 | [OSI Model & TCP/IP Suite – OSI modell és TCP/IP](03-OSI_Modell_TCP_IP/README.md) | ✅ | [✅](03-OSI_Modell_TCP_IP/lab/LAB.md) |
+| Day 4 | [Intro to the CLI – Bevezetés a parancssori felületbe](04-Intro_to_the_CLI/README.md) | ✅ | [✅](04-Intro_to_the_CLI/lab/LAB.md) |
 | Day 5 | [Ethernet LAN Switching (Part 1) – Ethernet LAN-kapcsolás 1.](05-Ethernet_LAN_Switching_1/README.md) | ✅ |  |
-| Day 6 | [Ethernet LAN Switching (Part 2) – Ethernet LAN-kapcsolás 2.](06-Ethernet_LAN_Switching_2/README.md) | ✅ | 🔜 |
+| Day 6 | [Ethernet LAN Switching (Part 2) – Ethernet LAN-kapcsolás 2.](06-Ethernet_LAN_Switching_2/README.md) | ✅ | [✅](06-Ethernet_LAN_Switching_2/lab/LAB.md) |
 | Day 7 | [IPv4 Addressing (Part 1) – IPv4-címzés 1.](07-IPv4_Addressing_1/README.md) | ✅ |  |
-| Day 8 | [IPv4 Addressing (Part 2) – IPv4-címzés 2.](08-IPv4_Addressing_2/README.md) | ✅ | 🔜 |
+| Day 8 | [IPv4 Addressing (Part 2) – IPv4-címzés 2.](08-IPv4_Addressing_2/README.md) | ✅ | [✅](08-IPv4_Addressing_2/lab/LAB.md) |
 | Day 9 | [Switch Interfaces – Switch interfészek](09-Switch_Interfaces/README.md) | 🔜 |  |
 | Day 10 | [The IPv4 Header – Az IPv4-fejléc](10-IPv4_Header/README.md) | 🔜 |  |
 | Day 11 | [Routing Fundamentals & Static Routing – Útválasztási alapok és statikus routing](11-Routing_Fundamentals/README.md) | 🔜 |  |

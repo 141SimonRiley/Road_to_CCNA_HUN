@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** What is the CLI? · Connecting to a Cisco device (console port, rollover cable) · Terminal emulator settings · User EXEC mode · Privileged EXEC mode · Shortcuts & context-sensitive help · Global configuration mode · enable password · running-config / startup-config · Saving the configuration · service password-encryption · enable secret · Canceling commands (`no`) · Review
 
+> 🧪 **Lab:** [Day 4 Lab – Basic Device Security](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -463,3 +465,5 @@ flowchart LR
 - A `?` és a **Tab** a legjobb barátod a CLI-ban.
 
 > **Kapcsolódó későbbi tananyag:** Day 5–6 – Ethernet LAN Switching · Day 9 – Switch Interfaces · Day 42 – SSH (VTY line, távoli elérés) · Packet Tracer labok.
+
+> 🧪 **Gyakorold:** [Day 4 Lab – Basic Device Security](lab/LAB.md)

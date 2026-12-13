@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** IPv4 Address Classes review · Maximum hosts per network · First and Last Usable Address · `show ip interface brief` · IPv4 Address configuration · `show interfaces` · `show interfaces description` · Configuring interface descriptions · Topics we covered
 
+> 🧪 **Lab:** [Day 8 Lab – IPv4 Addresses](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -326,3 +328,5 @@ show running-config interface <if>   ← az interfész konfigurációja
 - A **description** nem befolyásolja a működést, de a dokumentáció és a hibakeresés alapja.
 
 > **Kapcsolódó későbbi tananyag:** Day 9 – Switch Interfaces (speed, duplex, hibaszámlálók) · Day 10 – IPv4 Header · Day 11 – Routing Fundamentals · Day 13–15 – Subnetting.
+
+> 🧪 **Gyakorold:** [Day 8 Lab – IPv4 Addresses](lab/LAB.md)

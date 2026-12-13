@@ -7,6 +7,8 @@
 | **Forrás** | [Day 1 – Network Devices](https://www.youtube.com/watch?v=H8W9oMNSuwo) |
 | **Tanulási cél** | A számítógépes hálózatok alapvető felépítésének, a hálózati eszközök szerepének, funkcióinak és egymáshoz való viszonyának megértése. |
 
+> 🧪 **Lab:** [Day 1 Lab – Packet Tracer Introduction](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ## Tartalom
 
 1. [Mi az a hálózat?](#1-what-is-a-network--mi-az-a-hálózat)
@@ -352,3 +354,5 @@ A valós vállalati infrastruktúrák ennél összetettebbek lehetnek, és egyet
 - Az IDS felismeri a támadásokat, az IPS aktívan blokkolni is képes azokat.
 
 > **Kapcsolódó későbbi tananyag:** Day 2 – Interfaces and Cables · Day 3 – OSI Model & TCP/IP · Ethernet LAN Switching (Day 5–6) · Routing Fundamentals (Day 11).
+
+> 🧪 **Gyakorold:** [Day 1 Lab – Packet Tracer Introduction](lab/LAB.md)
