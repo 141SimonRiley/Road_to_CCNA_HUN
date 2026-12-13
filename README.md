@@ -14,8 +14,9 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 | Nap | Téma | Állapot |
 |---|---|---|
 | Day 1 | [Network Devices – Hálózati eszközök](01-Network-Devices/README.md) | ✅ |
-| Day 2 | Interfaces and Cables – Interfészek és kábelek | 🔜 |
+| Day 2 | [Interfaces and Cables – Interfészek és kábelek](02-Interfaces_and_Cables/README.md) | ✅ |
 | Day 3 | [OSI Model & TCP/IP Suite – OSI modell és TCP/IP](03-OSI_Modell_TCP_IP/README.md) | ✅ |
+| Day 4 | [Intro to the CLI – Bevezetés a parancssori felületbe](04-Intro_to_the_CLI/README.md) | ✅ |
 
 Jelmagyarázat: ✅ kész · 🚧 folyamatban · 🔜 tervezett
 
@@ -27,7 +28,10 @@ Road_to_CCNA_HUN/
 ├── 01-Network-Devices/
 │   └── README.md          ← a nap jegyzete
 ├── 02-Interfaces_and_Cables/
+│   └── README.md
 ├── 03-OSI_Modell_TCP_IP/
+│   └── README.md
+├── 04-Intro_to_the_CLI/
 │   └── README.md
 ├── ...
 └── LICENSE

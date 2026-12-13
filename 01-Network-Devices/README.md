@@ -1,8 +1,11 @@
 # Day 1 – Network Devices (Hálózati eszközök)
 
-> **Tananyag:** Jeremy's IT Lab – CCNA Day 1
-> **Témakör:** Network Fundamentals
-> **Tanulási cél:** A számítógépes hálózatok alapvető felépítésének, a hálózati eszközök szerepének, funkcióinak és egymáshoz való viszonyának megértése.
+| | |
+|---|---|
+| **Tananyag** | Jeremy's IT Lab – CCNA Day 1 |
+| **Témakör** | Network Fundamentals |
+| **Forrás** | [Day 1 – Network Devices](https://www.youtube.com/watch?v=H8W9oMNSuwo) |
+| **Tanulási cél** | A számítógépes hálózatok alapvető felépítésének, a hálózati eszközök szerepének, funkcióinak és egymáshoz való viszonyának megértése. |
 
 ## Tartalom
 
@@ -347,3 +350,5 @@ A valós vállalati infrastruktúrák ennél összetettebbek lehetnek, és egyet
 - A tűzfal biztonsági szabályok alapján engedélyezi vagy tiltja a forgalmat.
 - A Stateful Firewall nyilvántartja a kapcsolatok állapotát.
 - Az IDS felismeri a támadásokat, az IPS aktívan blokkolni is képes azokat.
+
+> **Kapcsolódó későbbi tananyag:** Day 2 – Interfaces and Cables · Day 3 – OSI Model & TCP/IP · Ethernet LAN Switching (Day 5–6) · Routing Fundamentals (Day 11).
