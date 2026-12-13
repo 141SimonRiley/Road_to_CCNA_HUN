@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Interfaces · Ethernet · Bits and bytes · Ethernet standards · UTP cables · 10BASE-T / 100BASE-TX pinouts · Straight-through & crossover · Auto MDI-X · 1000BASE-T / 10GBASE-T · Fiber-optic connections · Multimode & single-mode fiber · Fiber standards · UTP vs. fiber · Review
 
+> 🧪 **Lab:** [Day 2 Lab – Connecting Devices](lab/LAB.md) (Packet Tracer, kábelezési feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -615,3 +617,5 @@ Switch# show interfaces transceiver
 - Hibakeresést mindig a **fizikai réteggel** kezdj.
 
 > **Kapcsolódó későbbi tananyag:** Day 3 – OSI Model & TCP/IP · Day 4 – Intro to the CLI · Ethernet LAN Switching (Day 5–6) · Switch Interfaces (Day 9) · Power over Ethernet.
+
+> 🧪 **Gyakorold:** [Day 2 Lab – Connecting Devices](lab/LAB.md)
