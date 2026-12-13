@@ -66,7 +66,15 @@ Azok a hálózati eszközök, amelyek biztosítják, irányítják vagy szabály
 
 Két számítógép közvetlenül is összekapcsolható, azonban nagyobb számú végberendezés esetén célszerű központi hálózati eszközt, például switchet használni.
 
-![Egyszerű helyi hálózat csillagtopológiával](img/star-topologia.png)
+```mermaid
+graph TD
+  SW[Switch]
+  PC1[PC1] --- SW
+  PC2[PC2] --- SW
+  PC3[PC3] --- SW
+  PR[Nyomtató] --- SW
+  SRV[Szerver] --- SW
+```
 
 *Egyszerű helyi hálózat csillagtopológiával (Star Topology).*
 
@@ -141,7 +149,13 @@ A szerver nem feltétlenül dedikált fizikai eszköz. Lehet fizikai szerver, vi
 
 A **kliens-szerver modell** olyan kommunikációs modell, amelyben a kliensek szolgáltatásokat igényelnek, a szerverek pedig biztosítják ezeket.
 
-![Kliens-szerver modell](img/kliens-szerver.png)
+```mermaid
+sequenceDiagram
+  participant K as Kliens
+  participant S as Szerver
+  K->>S: Request (kérés)
+  S-->>K: Response (válasz)
+```
 
 Egy szerver egyszerre több kliens számára is biztosíthat szolgáltatásokat, illetve egyetlen eszközön több különböző szerveralkalmazás is működhet.
 
@@ -151,15 +165,17 @@ A kliens és szerver megnevezés nem az eszköz fizikai típusát, hanem az adot
 
 Például egy webszerver szerverként működik, amikor egy böngésző weboldalt kér tőle, ugyanakkor kliensként működik, amikor adatokat kér egy adatbázis-szervertől.
 
-![Egy eszköz egyszerre kliens és szerver](img/kliens-es-szerver-szerep.png)
+```mermaid
+graph LR
+  B[Böngésző<br/>kliens] -->|weboldal kérés| W[Webszerver<br/>szerver és kliens]
+  W -->|adat kérés| D[Adatbázis-szerver<br/>szerver]
+```
 
 > **CCNA szempontból fontos:** a kliens és a szerver kommunikációs szerepkörök, nem kizárólagos eszköztípusok.
 
 ---
 
 ## 6. Switches – Hálózati kapcsolók
-
-![Switch](img/switch.png)
 
 ### Definíció
 
@@ -202,8 +218,6 @@ Vállalati környezetben a switchekhez csatlakoznak a munkaállomások, IP-telef
 
 ## 7. Routers – Útválasztók
 
-![Router](img/router.png)
-
 ### Definíció
 
 A **router** olyan hálózati eszköz, amely különböző IP-hálózatokat kapcsol össze, és biztosítja a közöttük történő kommunikációt.
@@ -216,7 +230,16 @@ Az OSI-modell harmadik, hálózati rétegében (*Network Layer*) működik.
 - A **cél IP-cím** és a rendelkezésére álló útvonal-információk alapján határozza meg, hogy a csomagot melyik irányba kell továbbítani.
 - Az ismert útvonalakat a **routing táblában** (*Routing Table*) tartja nyilván.
 
-![Routing különböző hálózatok között](img/routing.png)
+```mermaid
+graph LR
+  subgraph N1[Hálózat A: 192.168.1.0/24]
+    PCA[PC A]
+  end
+  subgraph N2[Hálózat B: 192.168.2.0/24]
+    PCB[PC B]
+  end
+  PCA --- R[Router] --- PCB
+```
 
 | Tulajdonság | Jellemző |
 |---|---|
@@ -243,8 +266,6 @@ A routerek többek között vállalati telephelyek összekapcsolására, interne
 ---
 
 ## 8. Firewalls – Tűzfalak
-
-![Tűzfal](img/firewall.png)
 
 ### Definíció
 
@@ -286,7 +307,15 @@ A tűzfalak nemcsak a vállalati hálózat és az internet között helyezkedhet
 
 ## 9. A hálózati eszközök együttes működése
 
-![Egyszerűsített vállalati hálózati topológia](img/vallalati-topologia.png)
+```mermaid
+graph TD
+  INET((Internet)) --- R[Router]
+  R --- FW[Tűzfal]
+  FW --- SW[Switch]
+  SW --- PC1[Kliens 1]
+  SW --- PC2[Kliens 2]
+  SW --- SRV[Szerver]
+```
 
 *Egyszerűsített vállalati hálózati topológia.*
 
