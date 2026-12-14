@@ -11,10 +11,10 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 
 ## Tartalom
 
-**Állapot:** 🚧 Folyamatban · **8 / 63** nap kész (13%)
+**Állapot:** 🚧 Folyamatban · **16 / 63** nap kész (25%)
 
 ```text
-███░░░░░░░░░░░░░░░░░  13%
+█████░░░░░░░░░░░░░░░  25%
 ```
 
 | Nap | Téma | Jegyzet | Lab |
@@ -27,14 +27,14 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 | Day 6 | [Ethernet LAN Switching (Part 2) – Ethernet LAN-kapcsolás 2.](days/06-Ethernet_LAN_Switching_2/README.md) | ✅ | [✅](days/06-Ethernet_LAN_Switching_2/lab/LAB.md) |
 | Day 7 | [IPv4 Addressing (Part 1) – IPv4-címzés 1.](days/07-IPv4_Addressing_1/README.md) | ✅ | ➖ |
 | Day 8 | [IPv4 Addressing (Part 2) – IPv4-címzés 2.](days/08-IPv4_Addressing_2/README.md) | ✅ | [✅](days/08-IPv4_Addressing_2/lab/LAB.md) |
-| Day 9 | [Switch Interfaces – Switch interfészek](days/09-Switch_Interfaces/README.md) | 🔜 | 🔜 |
-| Day 10 | [The IPv4 Header – Az IPv4-fejléc](days/10-IPv4_Header/README.md) | 🔜 | ➖ |
-| Day 11 | [Routing Fundamentals & Static Routing – Útválasztási alapok és statikus routing](days/11-Routing_Fundamentals/README.md) | 🔜 | 🔜 |
-| Day 12 | [The Life of a Packet – Egy csomag útja](days/12-Life_of_a_Packet/README.md) | 🔜 | 🔜 |
-| Day 13 | [Subnetting (Part 1) – Alhálózatokra bontás 1.](days/13-Subnetting_1/README.md) | 🔜 | ➖ |
-| Day 14 | [Subnetting (Part 2) – Alhálózatokra bontás 2.](days/14-Subnetting_2/README.md) | 🔜 | ➖ |
-| Day 15 | [Subnetting (Part 3 – VLSM) – Alhálózatokra bontás 3. – VLSM](days/15-Subnetting_3_VLSM/README.md) | 🔜 | 🔜 |
-| Day 16 | [VLANs (Part 1) – VLAN-ok 1.](days/16-VLANs_1/README.md) | 🔜 | 🔜 |
+| Day 9 | [Switch Interfaces – Switch interfészek](days/09-Switch_Interfaces/README.md) | ✅ | 🔜 |
+| Day 10 | [The IPv4 Header – Az IPv4-fejléc](days/10-IPv4_Header/README.md) | ✅ | ➖ |
+| Day 11 | [Routing Fundamentals & Static Routing – Útválasztási alapok és statikus routing](days/11-Routing_Fundamentals/README.md) | ✅ | 🔜 |
+| Day 12 | [The Life of a Packet – Egy csomag útja](days/12-Life_of_a_Packet/README.md) | ✅ | 🔜 |
+| Day 13 | [Subnetting (Part 1) – Alhálózatokra bontás 1.](days/13-Subnetting_1/README.md) | ✅ | ➖ |
+| Day 14 | [Subnetting (Part 2) – Alhálózatokra bontás 2.](days/14-Subnetting_2/README.md) | ✅ | ➖ |
+| Day 15 | [Subnetting (Part 3 – VLSM) – Alhálózatokra bontás 3. – VLSM](days/15-Subnetting_3_VLSM/README.md) | ✅ | 🔜 |
+| Day 16 | [VLANs (Part 1) – VLAN-ok 1.](days/16-VLANs_1/README.md) | ✅ | 🔜 |
 | Day 17 | [VLANs (Part 2) – VLAN-ok 2.](days/17-VLANs_2/README.md) | 🔜 | 🔜 |
 | Day 18 | [VLANs (Part 3) – VLAN-ok 3.](days/18-VLANs_3/README.md) | 🔜 | 🔜 |
 | Day 19 | [DTP / VTP – DTP és VTP](days/19-DTP_VTP/README.md) | 🔜 | 🔜 |
