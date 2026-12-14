@@ -1,12 +1,12 @@
-# Road to CCNA 🇭🇺
+# Road to CCNA
 
-Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) ingyenes CCNA kurzusának napjai szerint felépítve.
+Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) ingyenes CCNA kurzusára felépítve.
 
 > A jegyzetek a saját szavaimmal készültek, tanulási segédletként. Nem helyettesítik az eredeti kurzust, nézd meg mellé a videókat is!
 
 ## Kinek szól?
 
-- Akik magyarul szeretnék átismételni a CCNA anyagát.
+- CCNA vizsgára készülőknek
 - Akik Jeremy's IT Lab kurzusával haladnak, és kell mellé egy tömör, rendszerezett jegyzet.
 
 ## Tartalom
@@ -110,4 +110,4 @@ Hibát találtál vagy van ötleted? Nyiss egy [Issue-t](../../issues)!
 
 ## Licenc
 
-[MIT](LICENSE) © Horváth Bence
+[MIT](LICENSE) © Simon Riley
