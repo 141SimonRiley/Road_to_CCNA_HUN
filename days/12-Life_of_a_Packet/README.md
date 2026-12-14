@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Things we'll cover · Network Topology · PC1 to R1 · R1 to R2 · R2 to R4 · R4 to PC4 · Reply from PC4 to PC1
 
+> 🧪 **Lab:** [Day 12 Lab – Life of a Packet](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -228,3 +230,5 @@ Ha egy csomag nem ér célba, ugyanezt a láncot kell végiggondolni, rétegenk�
 - Ez a folyamat a routing, a switching és az ARP **együttes** megértésének alapja.
 
 > **Kapcsolódó későbbi tananyag:** Day 13–15 – Subnetting · Day 16–18 – VLANs (inter-VLAN routing) · Day 24 – Dynamic Routing · Day 44–45 – NAT (ahol az IP-cím is megváltozik) · Day 51 – Dynamic ARP Inspection.
+
+> 🧪 **Gyakorold:** [Day 12 Lab – Life of a Packet](lab/LAB.md)

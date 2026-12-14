@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Day 14 Quiz 1–5 Answers · Subnetting Class A Networks · Practice Question 1 · Practice Question 2 · VLSM · VLSM Steps · Tokyo LAN A · Toronto LAN B · Toronto LAN A · Tokyo LAN B · Point-to-point connection · Additional Practice
 
+> 🧪 **Lab:** [Day 15 Lab – VLSM](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -248,3 +250,5 @@ Jeremy további gyakorlásra ajánlja a [subnettingpractice.com](https://subnett
 - A VLSM-hez **classless** routing protokoll kell (OSPF, EIGRP, RIPv2).
 
 > **Kapcsolódó későbbi tananyag:** Day 16–18 – VLANs (alhálózat VLAN-onként) · Day 24–28 – Dynamic Routing, OSPF (classless routing) · Day 31–33 – IPv6 (ahol a subnetting egyszerűbb).
+
+> 🧪 **Gyakorold:** [Day 15 Lab – VLSM](lab/LAB.md)

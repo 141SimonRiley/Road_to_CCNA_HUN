@@ -11,6 +11,8 @@
 >
 > **Part 2 fejezetei:** Connected & Local routes · Default Gateway · Routing Packets between PC1 & PC4 · Static Routes: Planning · Static Routes: Configuration · PC1 to PC4 communication · Static Route configuration (exit interface) · Default Route · Things we covered
 
+> 🧪 **Lab:** [Day 11 Labs – Configuring & Troubleshooting Static Routes](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -367,3 +369,5 @@ show ip interface brief       ← up/up-e a kimenő interfész
 - A **default route** `0.0.0.0/0`, a táblában `S*`, és a *Gateway of last resort* mutatja.
 
 > **Kapcsolódó későbbi tananyag:** Day 12 – Life of a Packet · Day 13–15 – Subnetting · Day 24 – Dynamic Routing (AD, metric, floating static) · Day 26–28 – OSPF · Day 29 – FHRP (redundáns default gateway).
+
+> 🧪 **Gyakorold:** [Day 11 Labs – Configuring & Troubleshooting Static Routes](lab/LAB.md)

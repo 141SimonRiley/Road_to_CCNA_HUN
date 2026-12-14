@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Switch/Router comparison · Network Topology · `show ip interface brief` · Router vs Switch interfaces · `show interfaces status` · Configuring interface speed and duplex · `interface range` · Full/Half Duplex · Ethernet Hubs · CSMA/CD · Collision Domains · Speed/Duplex Autonegotiation · Interface Errors · Things we covered
 
+> 🧪 **Lab:** [Day 9 Lab – Interface Configuration](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -362,3 +364,5 @@ FastEthernet0/2 is up, line protocol is up (connected)
 - Hibakeresésnél figyeld a **runts, giants, CRC, input/output errors, collisions** számlálókat.
 
 > **Kapcsolódó későbbi tananyag:** Day 10 – IPv4 Header · Day 16–18 – VLANs (a Vlan oszlop és a Vlan1 SVI) · Day 23 – EtherChannel · Day 49 – Port Security (err-disabled).
+
+> 🧪 **Gyakorold:** [Day 9 Lab – Interface Configuration](lab/LAB.md)

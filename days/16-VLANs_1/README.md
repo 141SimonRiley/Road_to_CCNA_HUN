@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** VLANs Part 1 · What is a LAN? · LANs/Broadcast Domains · What is a VLAN? · Segmenting at Layer 3 (Subnets) · Segmenting at Layer 2 (VLANs) · VLANs Summary · VLAN Configuration · Things we covered
 
+> 🧪 **Lab:** [Day 16 Lab – VLANs Part 1](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -285,3 +287,5 @@ show mac address-table vlan 10          ← tanult MAC-ek VLAN-onként
 - Konfiguráció: `switchport mode access` → `switchport access vlan X` → `vlan X` → `name NÉV`, ellenőrzés: `show vlan brief`.
 
 > **Kapcsolódó későbbi tananyag:** Day 17 – VLANs Part 2 (trunk, 802.1Q, Router on a Stick) · Day 18 – VLANs Part 3 (native VLAN, L3 switch, SVI) · Day 19 – DTP/VTP · Day 34–35 – ACL-ek · Day 46 – Voice VLAN.
+
+> 🧪 **Gyakorold:** [Day 16 Lab – VLANs Part 1](lab/LAB.md)
