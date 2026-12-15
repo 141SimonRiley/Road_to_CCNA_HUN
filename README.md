@@ -11,10 +11,10 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 
 ## Tartalom
 
-**Állapot:** 🚧 Folyamatban · **21 / 63** nap kész (33%)
+**Állapot:** 🚧 Folyamatban · **30 / 63** nap kész (48%)
 
 ```text
-███████░░░░░░░░░░░░░  33%
+██████████░░░░░░░░░░  48%
 ```
 
 | Nap | Téma | Jegyzet | Lab |
@@ -40,15 +40,15 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 | Day 19 | [DTP / VTP – DTP és VTP](days/19-DTP_VTP/README.md) | ✅ | 🔜 |
 | Day 20 | [Spanning Tree Protocol (Part 1) – Feszítőfa-protokoll 1.](days/20-Spanning_Tree_Protocol_1/README.md) | ✅ | 🔜 |
 | Day 21 | [Spanning Tree Protocol (Part 2) + STP Toolkit – Feszítőfa-protokoll 2. és STP-eszköztár](days/21-Spanning_Tree_Protocol_2/README.md) | ✅ | 🔜 |
-| Day 22 | [Rapid Spanning Tree Protocol – Gyors feszítőfa-protokoll](days/22-Rapid_Spanning_Tree_Protocol/README.md) | 🔜 | 🔜 |
-| Day 23 | [EtherChannel – Portösszevonás](days/23-EtherChannel/README.md) | 🔜 | 🔜 |
-| Day 24 | [Dynamic Routing – Dinamikus routing](days/24-Dynamic_Routing/README.md) | 🔜 | 🔜 |
-| Day 25 | [RIP & EIGRP – RIP és EIGRP](days/25-RIP_EIGRP/README.md) | 🔜 | 🔜 |
-| Day 26 | [OSPF (Part 1) – OSPF 1.](days/26-OSPF_1/README.md) | 🔜 | 🔜 |
-| Day 27 | [OSPF (Part 2) – OSPF 2.](days/27-OSPF_2/README.md) | 🔜 | 🔜 |
-| Day 28 | [OSPF (Part 3) – OSPF 3.](days/28-OSPF_3/README.md) | 🔜 | 🔜 |
-| Day 29 | [First Hop Redundancy Protocols – Átjáró-redundancia protokollok](days/29-First_Hop_Redundancy_Protocols/README.md) | 🔜 | 🔜 |
-| Day 30 | [TCP & UDP – TCP és UDP](days/30-TCP_UDP/README.md) | 🔜 | 🔜 |
+| Day 22 | [Rapid Spanning Tree Protocol – Gyors feszítőfa-protokoll](days/22-Rapid_Spanning_Tree_Protocol/README.md) | ✅ | 🔜 |
+| Day 23 | [EtherChannel – Portösszevonás](days/23-EtherChannel/README.md) | ✅ | 🔜 |
+| Day 24 | [Dynamic Routing – Dinamikus routing](days/24-Dynamic_Routing/README.md) | ✅ | 🔜 |
+| Day 25 | [RIP & EIGRP – RIP és EIGRP](days/25-RIP_EIGRP/README.md) | ✅ | 🔜 |
+| Day 26 | [OSPF (Part 1) – OSPF 1.](days/26-OSPF_1/README.md) | ✅ | 🔜 |
+| Day 27 | [OSPF (Part 2) – OSPF 2.](days/27-OSPF_2/README.md) | ✅ | 🔜 |
+| Day 28 | [OSPF (Part 3) – OSPF 3.](days/28-OSPF_3/README.md) | ✅ | 🔜 |
+| Day 29 | [First Hop Redundancy Protocols – Átjáró-redundancia protokollok](days/29-First_Hop_Redundancy_Protocols/README.md) | ✅ | 🔜 |
+| Day 30 | [TCP & UDP – TCP és UDP](days/30-TCP_UDP/README.md) | ✅ | 🔜 |
 | Day 31 | [IPv6 (Part 1) – IPv6 1.](days/31-IPv6_1/README.md) | 🔜 | 🔜 |
 | Day 32 | [IPv6 (Part 2) – IPv6 2.](days/32-IPv6_2/README.md) | 🔜 | 🔜 |
 | Day 33 | [IPv6 (Part 3) – IPv6 3.](days/33-IPv6_3/README.md) | 🔜 | 🔜 |
