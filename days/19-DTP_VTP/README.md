@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · DTP Intro · DTP Configuration · DTP Modes · DTP Mode Chart · Disabling DTP · Trunk Encapsulation Negotiation via DTP · VTP Intro · VTP Servers/Clients · VTP Demonstration/Configuration · VTP Transparent · VTP Version Configuration · VTP Summary · Things we covered
 
+> 🧪 **Lab:** [Day 19 Lab – DTP / VTP](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 > **Megjegyzés:** a DTP és a VTP már **nem** szerepel kifejezetten a CCNA 200-301 vizsgatémák között, de a gyakorlatban (és a régi hálózatokban) gyakran találkozol velük, és segítenek megérteni, miért kell a portokat kézzel konfigurálni.
 
 ---
@@ -322,6 +324,8 @@ show vlan brief                     ← szinkronizált VLAN-ok
 - A **transparent** mód nem szinkronizál, de továbbítja a hirdetéseket.
 
 > **Kapcsolódó későbbi tananyag:** Day 20–22 – STP · Day 23 – EtherChannel · Day 48 – Security Fundamentals (switch spoofing, VLAN hopping) · Day 63 – Ansible.
+
+> 🧪 **Gyakorold:** [Day 19 Lab – DTP / VTP](lab/LAB.md)
 
 ---
 

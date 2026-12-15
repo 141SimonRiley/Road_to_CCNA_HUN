@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · OSPF Cost · Changing the reference bandwidth · OSPF Cost (cont.) · OSPF Cost summary · OSPF Neighbors · Neighbor states (Down, Init, 2-way, Exstart, Exchange, Loading, Full) · OSPF Neighbors summary · OSPF Message types chart · OSPF 'show' commands · OSPF Configuration (cont.) · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 27 Lab – OSPF Part 2](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -295,6 +297,8 @@ Mennyi ideig vár alapból egy OSPF router (broadcast hálózaton), mielőtt elv
 - Az öt OSPF üzenettípust számmal együtt kell tudni.
 
 > **Kapcsolódó későbbi tananyag:** Day 28 – OSPF Part 3 (network típusok, DR/BDR, szomszédsági feltételek, LSA típusok) · Day 31–33 – IPv6 (OSPFv3).
+
+> 🧪 **Gyakorold:** [Day 27 Lab – OSPF Part 2](lab/LAB.md)
 
 ---
 

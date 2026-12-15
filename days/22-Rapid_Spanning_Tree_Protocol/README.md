@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · STP Version Comparison · RSTP Intro · STP/RSTP Similarities · RSTP Port Costs · STP Port States · RSTP Port States · RSTP Port Roles · Alternate (+UplinkFast) · BackboneFast · UplinkFast/BackboneFast Summary · Backup · RSTP Quiz 1 · RSTP Configuration/Verification · RSTP BPDU (Wireshark) · RSTP Hello timer, Aging · RSTP Link Types (Edge, Point-to-Point, Shared) · Things we covered · RSTP Quiz 2–4
 
+> 🧪 **Lab:** [Day 22 Lab – Rapid STP](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -297,6 +299,8 @@ show spanning-tree detail         ← topológia-változások száma, ideje
 - Link típusok: **edge, point-to-point, shared**.
 
 > **Kapcsolódó későbbi tananyag:** Day 23 – EtherChannel · Day 52 – LAN Architectures · Day 48–51 – Security.
+
+> 🧪 **Gyakorold:** [Day 22 Lab – Rapid STP](lab/LAB.md)
 
 ---
 

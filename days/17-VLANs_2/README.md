@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Review of Topology · Trunk Ports · VLAN Tagging (ISL/802.1Q) · 802.1Q Tag (TPID, PCP, DEI, VID) · VLAN Ranges · Traffic over Trunk Ports · Native VLAN · Trunk Configuration · Modifying allowed VLANs · Native VLAN Configuration · Router on a Stick (ROAS) · ROAS Configuration · ROAS Review · Things we covered
 
+> 🧪 **Lab:** [Day 17 Lab – VLANs Part 2 (Trunk és Router on a Stick)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -439,6 +441,8 @@ show running-config | section interface  ← subinterface konfiguráció
 - **ROAS:** `interface g0/0.X` → `encapsulation dot1q X` → `ip address`, a switch port pedig trunk.
 
 > **Kapcsolódó későbbi tananyag:** Day 18 – VLANs Part 3 (native VLAN a routeren, L3 switch, SVI) · Day 19 – DTP/VTP · Day 20–22 – STP · Day 46–47 – QoS (PCP/CoS) · Day 48 – Security Fundamentals (VLAN hopping).
+
+> 🧪 **Gyakorold:** [Day 17 Lab – VLANs Part 2 (Trunk és Router on a Stick)](lab/LAB.md)
 
 ---
 

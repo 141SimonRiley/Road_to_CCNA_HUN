@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Loopback Interfaces · OSPF Network Types · Broadcast network type · DR/BDR Election · OSPF Priority · Point-to-Point network type · Serial Interfaces · Serial Interfaces summary · Point-to-Point (cont.) · Manually configure OSPF Network type · Broadcast vs Point-to-Point chart · OSPF Neighbor Requirements · OSPF LSA Types · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 28 Lab – OSPF Part 3 (hibaelhárítás)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -322,6 +324,8 @@ debug ip ospf adj
 - LSA: **Type 1** minden router, **Type 2** a DR, **Type 5** az ASBR.
 
 > **Kapcsolódó későbbi tananyag:** Day 29 – FHRP · Day 31–33 – IPv6 (OSPFv3) · Day 40–41 – SNMP, Syslog (loopback forrás).
+
+> 🧪 **Gyakorold:** [Day 28 Lab – OSPF Part 3 (hibaelhárítás)](lab/LAB.md)
 
 ---
 

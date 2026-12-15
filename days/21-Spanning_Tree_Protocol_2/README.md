@@ -15,6 +15,8 @@
 >
 > **Part 4 fejezetei:** Unidirectional links · Loop Guard – the problem · Loop Guard – the solution · Loop Guard: CLI demonstration · Loop Guard & Root Guard
 
+> 🧪 **Lab:** [Day 21 Lab – Configuring Spanning Tree (STP konfigurálása)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -684,6 +686,8 @@ show errdisable recovery                    ← automatikus visszaállítás
 - A root bridge-et kézzel állítsd: `spanning-tree vlan X root primary` / `priority`.
 
 > **Kapcsolódó későbbi tananyag:** Day 22 – Rapid STP (gyors konvergencia, alternate/backup port) · Day 23 – EtherChannel · Day 48–51 – Security (err-disabled, Port Security, DHCP Snooping, DAI) · Day 52 – LAN Architectures.
+
+> 🧪 **Gyakorold:** [Day 21 Lab – Configuring Spanning Tree (STP konfigurálása)](lab/LAB.md)
 
 ---
 

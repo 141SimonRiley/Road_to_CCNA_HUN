@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Network Redundancy · Layer 2 Loops (Broadcast Storms) · STP Intro · Hubs, bridges, and switches · STP Demonstration · STP BPDUs, Root Bridge election · PVST, Extended System ID · STP Quiz 1–2 (Root Bridge) · Root Port selection (Root Cost, Neighbor Bridge ID, Neighbor Port ID) · STP Quiz 3–4 · Blocking Ports · Non-Designated Port selection · STP Process Summary · STP Quiz 5–6
 
+> 🧪 **Lab:** [Day 20 Lab – Analyzing STP (Az STP elemzése)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -363,6 +365,8 @@ show spanning-tree interface g0/0     ← egy port szerepe VLAN-onként
 - Az STP költségtáblát (100 / 19 / 4 / 2) **fejből** kell tudni.
 
 > **Kapcsolódó későbbi tananyag:** Day 21 – STP Part 2 (port állapotok, időzítők, PortFast, BPDU Guard, konfiguráció) · Day 22 – Rapid STP · Day 23 – EtherChannel · Day 52 – LAN Architectures.
+
+> 🧪 **Gyakorold:** [Day 20 Lab – Analyzing STP (Az STP elemzése)](lab/LAB.md)
 
 ---
 

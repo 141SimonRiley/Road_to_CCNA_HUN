@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Native VLAN on a Router · Configuring Native VLAN on a Router · Wireshark Analysis (SW2 → R1, R1 → SW2) · Intro to Layer 3 (Multilayer) Switches · Layer 3 Switch Characteristics · Inter-VLAN Routing via SVI · R1 Configuration · SW2 Layer 3 Connection Configuration · SVI Configuration · Requirements for an SVI to be 'up/up' · Inter-VLAN Routing via SVI Summary · Things we covered
 
+> 🧪 **Lab:** [Day 18 Lab – Multilayer Switching (Inter-VLAN routing SVI-okkal)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -319,6 +321,8 @@ show running-config | include ip routing
 - Az SVI alapból **shutdown**, és csak akkor **up/up**, ha a VLAN létezik és van benne aktív port.
 
 > **Kapcsolódó későbbi tananyag:** Day 19 – DTP/VTP · Day 20–22 – STP (trunk forwarding állapot) · Day 29 – FHRP (HSRP az SVI-okon) · Day 52 – LAN Architectures (core/distribution L3 switchek).
+
+> 🧪 **Gyakorold:** [Day 18 Lab – Multilayer Switching (Inter-VLAN routing SVI-okkal)](lab/LAB.md)
 
 ---
 

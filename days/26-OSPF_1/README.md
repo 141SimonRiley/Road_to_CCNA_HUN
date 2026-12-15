@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Review – Types of Dynamic Routing Protocols · Review – How Link State Protocols work · OSPF intro · LSA Flooding · Basic Process of OSPF · OSPF Areas · OSPF Area Rules · Basic OSPF Configuration · passive-interface command · advertise a default route into OSPF · show ip protocols · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 26 Lab – OSPF Part 1](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -316,6 +318,8 @@ show ip route ospf
 - Router ID kiválasztás: **kézi → legmagasabb loopback → legmagasabb fizikai**.
 
 > **Kapcsolódó későbbi tananyag:** Day 27 – OSPF Part 2 (cost, szomszédság, üzenettípusok) · Day 28 – OSPF Part 3 (network típusok, DR/BDR, LSA típusok).
+
+> 🧪 **Gyakorold:** [Day 26 Lab – OSPF Part 1](lab/LAB.md)
 
 ---
 

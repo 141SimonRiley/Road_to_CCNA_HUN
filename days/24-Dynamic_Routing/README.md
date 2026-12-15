@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Network Topology · Network route/Host route · Dynamic routing · Dynamic vs Static routing · Dynamic routing summary · Dynamic routing protocol types · IGP/EGP algorithm types · Distance Vector · Link State · Metric · ECMP with Static Routes · IGP Metric chart · Administrative Distance · Configure AD of a Static Route · Floating Static Routes · Things we covered · Quiz 1–3
 
+> 🧪 **Lab:** [Day 24 Lab – Floating Static Routes](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -272,6 +274,8 @@ show ip protocols                ← futó routing protokollok
 - A **floating static route** AD-je nagyobb, mint az elsődleges dinamikus útvonalé.
 
 > **Kapcsolódó későbbi tananyag:** Day 25 – RIP & EIGRP · Day 26–28 – OSPF · Day 29 – FHRP.
+
+> 🧪 **Gyakorold:** [Day 24 Lab – Floating Static Routes](lab/LAB.md)
 
 ---
 

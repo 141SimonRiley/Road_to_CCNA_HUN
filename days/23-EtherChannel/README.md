@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Why EtherChannel is needed · EtherChannel intro · EtherChannel Load-Balancing · Load-Balancing verification and configuration · EtherChannel protocols – PAgP, LACP, Static · Configuration – PAgP · LACP · Static · Manually configure negotiation protocol · EtherChannel Requirements · Verification (show etherchannel summary / port-channel) · Layer 3 EtherChannel · Configuration/Verification command review · Quiz 1–3
 
+> 🧪 **Lab:** [Day 23 Lab – EtherChannel](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -315,6 +317,8 @@ Négy 1 Gbps-os tagportból álló EtherChannel van két switch között. Egyetl
 - Egy flow mindig egy tagporton megy.
 
 > **Kapcsolódó későbbi tananyag:** Day 24 – Dynamic Routing (ECMP) · Day 29 – FHRP · Day 52 – LAN Architectures.
+
+> 🧪 **Gyakorold:** [Day 23 Lab – EtherChannel](lab/LAB.md)
 
 ---
 

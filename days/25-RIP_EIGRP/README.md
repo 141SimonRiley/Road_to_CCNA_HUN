@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · RIP intro · RIPv1 and RIPv2 · RIP Configuration · 'network' command · 'passive-interface' command · Advertise default route via RIP · 'show ip protocols' (RIP) · EIGRP intro · EIGRP Configuration · Wildcard Masks · EIGRP Configuration (cont.) · 'show ip protocols' (EIGRP) · EIGRP Router ID · 'show ip route' (EIGRP) · Things we covered · Quiz 1–3
 
+> 🧪 **Lab:** [Day 25 Lab – EIGRP Configuration](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 > **Megjegyzés:** a RIP és az EIGRP **nem** szerepel kifejezetten a jelenlegi CCNA vizsgatémák között (az OSPF igen), de a működésük és a konfigurációjuk logikája (network parancs, wildcard maszk, passive-interface, router ID) az OSPF-nél is visszaköszön.
 
 ---
@@ -361,6 +363,8 @@ R1-en `router rip` alatt `network 172.16.5.0` van. Melyik interfészeken lesz ak
 - AD: **EIGRP 90**, **RIP 120**.
 
 > **Kapcsolódó későbbi tananyag:** Day 26–28 – OSPF · Day 34–35 – ACL-ek (wildcard maszk).
+
+> 🧪 **Gyakorold:** [Day 25 Lab – EIGRP Configuration](lab/LAB.md)
 
 ---
 
