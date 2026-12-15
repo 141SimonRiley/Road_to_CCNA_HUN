@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 12 |
 | **Témakör** | IP Connectivity – Packet Forwarding / Network Fundamentals – ARP, Switching |
-| **Forrás** | [Day 12 – The Life of a Packet](https://www.youtube.com/watch?v=4YrYV2io3as) |
+| **Forrás** | [Day 12 – The Life of a Packet](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Lépésről lépésre végigkövetni, hogyan jut el egy csomag PC1-től PC4-ig több routeren keresztül: mikor kell ARP, mi változik (MAC-címek) és mi marad változatlan (IP-címek) az egyes hopokon, és hogyan zajlik a válasz. |
 
 > **Videó fejezetei:** Things we'll cover · Network Topology · PC1 to R1 · R1 to R2 · R2 to R4 · R4 to PC4 · Reply from PC4 to PC1

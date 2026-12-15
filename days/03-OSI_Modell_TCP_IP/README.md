@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 3 |
 | **Témakör** | Network Fundamentals |
-| **Forrás** | [Day 3 – How the TCP/IP Model Actually Works](https://www.youtube.com/watch?v=yM-XNq9ADlI) |
+| **Forrás** | [Day 3 – How the TCP/IP Model Actually Works](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | A hálózati kommunikáció rétegelt működésének, a TCP/IP- és az OSI-modell felépítésének, az adatbeágyazás (encapsulation) folyamatának és a PDU-k elnevezésének megértése. |
 
 > **Videó fejezetei:** Protocols and Standards · A bit of history · Who defines the standards? · Layered models · Analogies (letter, model, separation) · The TCP/IP model · Layer 1–5 · Encapsulation & decapsulation · Protocol data units · Adjacent-layer / Same-layer interaction · Separation of layers · The OSI model · Other versions · Review

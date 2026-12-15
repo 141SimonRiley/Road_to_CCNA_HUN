@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 18 |
 | **Témakör** | Network Access – VLANs, Trunking / IP Connectivity – Inter-VLAN routing |
-| **Forrás** | [Day 18 – VLANs (Part 3)](https://www.youtube.com/watch?v=OkPB028l2eE) |
+| **Forrás** | [Day 18 – VLANs (Part 3)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni, hogyan kezeli a router a native VLAN-t (ROAS mellett), mi a Layer 3 (multilayer) switch, hogyan működik az inter-VLAN routing SVI-okkal, mit jelent a routed port (`no switchport`), és milyen feltételekkel lesz egy SVI `up/up`. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Native VLAN on a Router · Configuring Native VLAN on a Router · Wireshark Analysis (SW2 → R1, R1 → SW2) · Intro to Layer 3 (Multilayer) Switches · Layer 3 Switch Characteristics · Inter-VLAN Routing via SVI · R1 Configuration · SW2 Layer 3 Connection Configuration · SVI Configuration · Requirements for an SVI to be 'up/up' · Inter-VLAN Routing via SVI Summary · Things we covered

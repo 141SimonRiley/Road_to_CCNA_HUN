@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 10 |
 | **Témakör** | Network Fundamentals – IPv4 / OSI Layer 3 |
-| **Forrás** | [Day 10 – IPv4 Header](https://www.youtube.com/watch?v=aQB22y4liXA) |
+| **Forrás** | [Day 10 – IPv4 Header](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Az IPv4-fejléc mezőinek (méret, jelentés, tipikus értékek) ismerete, a fragmentáció és a TTL szerepének megértése, valamint egy IPv4-csomag fejlécének értelmezése Wiresharkban. |
 
 > **Videó fejezetei:** OSI Model – PDUs review · IPv4 Header · Version · IHL · DSCP · ECN · Total Length · Identification · Flags · Fragment Offset · Time To Live · Protocol · Header Checksum · Source/Destination IP Address · Options · Wireshark Packet Capture · Things we covered

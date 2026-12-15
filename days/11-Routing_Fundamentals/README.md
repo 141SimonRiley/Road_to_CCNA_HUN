@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 11 (Part 1 + Part 2) |
 | **Témakör** | IP Connectivity – Routing Table / Static Routing |
-| **Forrás** | [Day 11 Part 1 – Routing Fundamentals](https://www.youtube.com/watch?v=aHwAm8GYbn8) · [Day 11 Part 2 – Static Routing](https://www.youtube.com/watch?v=YCv4-_sMvYE) |
+| **Forrás** | [Day 11 Part 1 – Routing Fundamentals](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) · [Day 11 Part 2 – Static Routing](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | A routing működésének megértése, a routing tábla (`show ip route`) olvasása, a connected és local route-ok, a **longest prefix match** szerinti útvonalválasztás, a default gateway szerepe, valamint statikus és default route-ok konfigurálása. |
 
 > **Part 1 fejezetei:** What is routing? · R1 Pre-config (IP Addresses) · Routing Table (`show ip route`) · Connected and Local Routes · Route Selection · Route Selection Practice · Summary · Things we covered

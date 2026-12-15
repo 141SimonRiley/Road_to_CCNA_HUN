@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 25 |
 | **Témakör** | IP Connectivity – Dynamic Routing (RIP, EIGRP) |
-| **Forrás** | [Day 25 – RIP & EIGRP](https://www.youtube.com/watch?v=N8PiZDld6Zc) |
+| **Forrás** | [Day 25 – RIP & EIGRP](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megismerni a RIP (v1, v2) működését és konfigurálását (`network`, `passive-interface`, default route hirdetése, `show ip protocols`), az EIGRP jellemzőit és konfigurálását, a wildcard maszkokat, valamint az EIGRP router ID kiválasztását és a routing tábla EIGRP-bejegyzéseit. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · RIP intro · RIPv1 and RIPv2 · RIP Configuration · 'network' command · 'passive-interface' command · Advertise default route via RIP · 'show ip protocols' (RIP) · EIGRP intro · EIGRP Configuration · Wildcard Masks · EIGRP Configuration (cont.) · 'show ip protocols' (EIGRP) · EIGRP Router ID · 'show ip route' (EIGRP) · Things we covered · Quiz 1–3

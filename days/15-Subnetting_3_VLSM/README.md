@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 15 |
 | **Témakör** | Network Fundamentals – IPv4 Addressing and Subnetting |
-| **Forrás** | [Day 15 – Subnetting (Part 3 – VLSM)](https://www.youtube.com/watch?v=z-JqCedc9EI) |
+| **Forrás** | [Day 15 – Subnetting (Part 3 – VLSM)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | A osztályú hálózatok felosztása, valamint a **VLSM** (Variable-Length Subnet Masks) módszer elsajátítása: egy címblokk különböző méretű alhálózatokra bontása a lehető legkisebb pazarlással. |
 
 > **Videó fejezetei:** Day 14 Quiz 1–5 Answers · Subnetting Class A Networks · Practice Question 1 · Practice Question 2 · VLSM · VLSM Steps · Tokyo LAN A · Toronto LAN B · Toronto LAN A · Tokyo LAN B · Point-to-point connection · Additional Practice

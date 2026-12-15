@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 9 |
 | **Témakör** | Network Access – Switch Interfaces / Network Fundamentals – Ethernet |
-| **Forrás** | [Day 9 – Switch Interfaces](https://www.youtube.com/watch?v=cCqluocfQe0) |
+| **Forrás** | [Day 9 – Switch Interfaces](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | A switch- és routerinterfészek közti különbségek megértése, a sebesség (speed) és a duplex beállítása, az `interface range` használata, a half/full duplex, a CSMA/CD és a collision domain fogalma, az autonegotiation szabályai, valamint az interfész-hibaszámlálók értelmezése. |
 
 > **Videó fejezetei:** Switch/Router comparison · Network Topology · `show ip interface brief` · Router vs Switch interfaces · `show interfaces status` · Configuring interface speed and duplex · `interface range` · Full/Half Duplex · Ethernet Hubs · CSMA/CD · Collision Domains · Speed/Duplex Autonegotiation · Interface Errors · Things we covered

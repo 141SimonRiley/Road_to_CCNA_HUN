@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 6 |
 | **Témakör** | Network Access / Network Fundamentals |
-| **Forrás** | [Day 6 – Ethernet LAN Switching (Part 2)](https://www.youtube.com/watch?v=5q1pqdmdPjo) |
+| **Forrás** | [Day 6 – Ethernet LAN Switching (Part 2)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Az ARP működésének (request, reply, ARP-tábla), a broadcast keretek, a ping és a Wireshark-elemzés, valamint a switch MAC-címtáblájának megtekintése és törlése. |
 
 > **Videó fejezetei:** Ethernet Frame · ARP · ARP Request · ARP Reply · ARP Table · GNS3 · Ping · Wireshark packet capture · MAC Address Table · Clearing the MAC Address Table · Ethernet Frame review · Topics we covered

@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 21 (Part 1–4) |
 | **Témakör** | Network Access – Spanning Tree Protocol (STP), STP Toolkit |
-| **Forrás** | [Day 21 – Spanning Tree Protocol (Part 2)](https://www.youtube.com/watch?v=nWpldCc8msY) · Day 21 Part 2 – *BPDU Guard and BPDU Filter* · Day 21 Part 3 – *Root Guard* · Day 21 Part 4 – *Loop Guard* (a kiegészítő videók Jeremy [CCNA playlistjében](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) a Day 21 után) |
+| **Forrás** | [Day 21 – Spanning Tree Protocol (Part 2)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) · Day 21 Part 2 – *BPDU Guard and BPDU Filter* · Day 21 Part 3 – *Root Guard* · Day 21 Part 4 – *Loop Guard* (a kiegészítő videók Jeremy [CCNA playlistjében](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) a Day 21 után) |
 | **Tanulási cél** | Megismerni az STP port állapotait és időzítőit, a BPDU felépítését, az STP mód, a root bridge, a port cost / port priority beállítását és a VLAN-onkénti terheléselosztást; valamint részletesen az STP Toolkit elemeit: PortFast, BPDU Guard, ErrDisable és helyreállítása, BPDU Filter, Root Guard és Loop Guard. |
 
 > **Part 1 fejezetei:** STP Port States (Blocking, Listening, Learning, Forwarding) · STP Port States Chart · STP Timers (Hello, Forward Delay, Max Age) · STP BPDU (Wireshark) · STP Toolkit – PortFast · BPDU Guard · Root Guard/Loop Guard · STP Configuration – Mode · Root Bridge · STP Load-Balancing · STP Quiz 7 · Port Cost/Priority · STP Quiz 8–10

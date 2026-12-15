@@ -7,16 +7,16 @@
 **Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és Packet Tracer labok**<br>
 a [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) ingyenes CCNA kurzusára felépítve, Day 1-től Day 63-ig.
 
-![CCNA 200-301](https://img.shields.io/badge/Cisco-CCNA%20200--301-1BA0D7?logo=cisco&logoColor=white) ![Nyelv: magyar](https://img.shields.io/badge/nyelv-magyar-CE2939) ![Jegyzetek](https://img.shields.io/badge/jegyzetek-30%2F63-2ea44f) ![Labok](https://img.shields.io/badge/labok-23%2F50-8957e5) ![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-.pkt-049fd9) ![Licenc: MIT](https://img.shields.io/badge/licenc-MIT-blue) ![Utolsó commit](https://img.shields.io/github/last-commit/141SimonRiley/road-to-ccna?label=friss%C3%ADtve)
+![CCNA 200-301](https://img.shields.io/badge/Cisco-CCNA%20200--301-1BA0D7?logo=cisco&logoColor=white) ![Nyelv: magyar](https://img.shields.io/badge/nyelv-magyar-CE2939) ![Jegyzetek](https://img.shields.io/badge/jegyzetek-40%2F63-2ea44f) ![Labok](https://img.shields.io/badge/labok-23%2F50-8957e5) ![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-.pkt-049fd9) ![Licenc: MIT](https://img.shields.io/badge/licenc-MIT-blue) ![Utolsó commit](https://img.shields.io/github/last-commit/141SimonRiley/road-to-ccna?label=friss%C3%ADtve)
 
 [Haladás](#-haladás) · [Hogyan használd](#-hogyan-használd) · [Tartalom](#-tartalom) · [Felépítés](#️-felépítés) · [Források](#-hasznos-források)
 
 </div>
 
 > [!TIP]
-> **📍 Itt tartok:** ✅ utolsó kész nap: [Day 30 · TCP & UDP – TCP és UDP](days/30-TCP_UDP/README.md)  
-> ⏭️ következő: [Day 31 · IPv6 (Part 1) – IPv6 1.](days/31-IPv6_1/README.md)  
-> 🧪 még hiányzó lab: Day 29, Day 30
+> **📍 Itt tartok:** ✅ utolsó kész nap: [Day 40 · SNMP – Hálózatfelügyelet](days/40-SNMP/README.md)  
+> ⏭️ következő: [Day 41 · Syslog – Naplózás](days/41-Syslog/README.md)  
+> 🧪 még hiányzó lab: Day 29–40
 
 > [!NOTE]
 > A jegyzetek a saját szavaimmal készültek, tanulási segédletként. Nem helyettesítik az eredeti kurzust, nézd meg mellé a videókat is!
@@ -29,10 +29,10 @@ a [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) ingyenes CCNA kurzus�
 
 ## 📊 Haladás
 
-**Állapot:** 🚧 Folyamatban · **30 / 63** jegyzet kész (48%) · **23 / 50** lab kész (46%)
+**Állapot:** 🚧 Folyamatban · **40 / 63** jegyzet kész (63%) · **23 / 50** lab kész (46%)
 
 ```text
-Jegyzetek  ██████████░░░░░░░░░░   48%   30/63
+Jegyzetek  █████████████░░░░░░░   63%   40/63
 Labok      █████████░░░░░░░░░░░   46%   23/50
 ```
 
@@ -40,11 +40,11 @@ Témakörönként, a CCNA 200-301 v1.1 vizsgatematika (blueprint) szerint (a nap
 
 | | Témakör | Vizsgasúly | Jegyzet | Lab | Haladás |
 |:-:|---|:-:|:-:|:-:|---|
-| 🌐 | 1.0 Network Fundamentals | 20% | 11/18 | 6/13 | `██████░░░░` 61% |
-| 🔀 | 2.0 Network Access | 20% | 11/14 | 10/12 | `████████░░` 79% |
+| 🌐 | 1.0 Network Fundamentals | 20% | 14/18 | 6/13 | `████████░░` 78% |
+| 🔀 | 2.0 Network Access | 20% | 12/14 | 10/12 | `█████████░` 86% |
 | 🧭 | 3.0 IP Connectivity | 25% | 8/8 | 7/8 | `██████████` 100% |
-| 🛠️ | 4.0 IP Services | 10% | 0/11 | 0/11 | `░░░░░░░░░░` 0% |
-| 🔒 | 5.0 Security Fundamentals | 15% | 0/7 | 0/6 | `░░░░░░░░░░` 0% |
+| 🛠️ | 4.0 IP Services | 10% | 4/11 | 0/11 | `████░░░░░░` 36% |
+| 🔒 | 5.0 Security Fundamentals | 15% | 2/7 | 0/6 | `███░░░░░░░` 29% |
 | 🤖 | 6.0 Automation and Programmability | 10% | 0/5 | ➖ | `░░░░░░░░░░` 0% |
 
 > [!IMPORTANT]
@@ -131,21 +131,21 @@ Témakör jelölése: 🌐 Alapok · 🔀 Hozzáférés · 🧭 Routing · 🛠�
 
 </details>
 
-<details>
-<summary><b>🔜 Day 31–40</b> · IPv6, ACL, CDP/LLDP, NTP, DNS, DHCP, SNMP · Jegyzet 0/10 · Lab 0/10</summary>
+<details open>
+<summary><b>🚧 Day 31–40</b> · IPv6, ACL, CDP/LLDP, NTP, DNS, DHCP, SNMP · Jegyzet 10/10 · Lab 0/10</summary>
 
 | Nap | Téma | Jegyzet | Lab |
 |---|---|:---:|:---:|
-| 🌐 31 | [IPv6 (Part 1) – IPv6 1.](days/31-IPv6_1/README.md) | 🔜 | 🔜 |
-| 🌐 32 | [IPv6 (Part 2) – IPv6 2.](days/32-IPv6_2/README.md) | 🔜 | 🔜 |
-| 🌐 33 | [IPv6 (Part 3) – IPv6 3.](days/33-IPv6_3/README.md) | 🔜 | 🔜 |
-| 🔒 34 | [Standard ACLs – Standard hozzáférési listák](days/34-Standard_ACLs/README.md) | 🔜 | 🔜 |
-| 🔒 35 | [Extended ACLs – Kiterjesztett hozzáférési listák](days/35-Extended_ACLs/README.md) | 🔜 | 🔜 |
-| 🔀 36 | [CDP & LLDP – CDP és LLDP](days/36-CDP_LLDP/README.md) | 🔜 | 🔜 |
-| 🛠️ 37 | [NTP – Időszinkronizálás](days/37-NTP/README.md) | 🔜 | 🔜 |
-| 🛠️ 38 | [DNS – Névfeloldás](days/38-DNS/README.md) | 🔜 | 🔜 |
-| 🛠️ 39 | [DHCP – Dinamikus címkiosztás](days/39-DHCP/README.md) | 🔜 | 🔜 |
-| 🛠️ 40 | [SNMP – Hálózatfelügyelet](days/40-SNMP/README.md) | 🔜 | 🔜 |
+| 🌐 31 | [IPv6 (Part 1) – IPv6 1.](days/31-IPv6_1/README.md) | ✅ | 🔜 |
+| 🌐 32 | [IPv6 (Part 2) – IPv6 2.](days/32-IPv6_2/README.md) | ✅ | 🔜 |
+| 🌐 33 | [IPv6 (Part 3) – IPv6 3.](days/33-IPv6_3/README.md) | ✅ | 🔜 |
+| 🔒 34 | [Standard ACLs – Standard hozzáférési listák](days/34-Standard_ACLs/README.md) | ✅ | 🔜 |
+| 🔒 35 | [Extended ACLs – Kiterjesztett hozzáférési listák](days/35-Extended_ACLs/README.md) | ✅ | 🔜 |
+| 🔀 36 | [CDP & LLDP – CDP és LLDP](days/36-CDP_LLDP/README.md) | ✅ | 🔜 |
+| 🛠️ 37 | [NTP – Időszinkronizálás](days/37-NTP/README.md) | ✅ | 🔜 |
+| 🛠️ 38 | [DNS – Névfeloldás](days/38-DNS/README.md) | ✅ | 🔜 |
+| 🛠️ 39 | [DHCP – Dinamikus címkiosztás](days/39-DHCP/README.md) | ✅ | 🔜 |
+| 🛠️ 40 | [SNMP – Hálózatfelügyelet](days/40-SNMP/README.md) | ✅ | 🔜 |
 
 </details>
 

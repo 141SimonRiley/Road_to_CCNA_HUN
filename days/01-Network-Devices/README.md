@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 1 |
 | **Témakör** | Network Fundamentals |
-| **Forrás** | [Day 1 – Network Devices](https://www.youtube.com/watch?v=H8W9oMNSuwo) |
+| **Forrás** | [Day 1 – Network Devices](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | A számítógépes hálózatok alapvető felépítésének, a hálózati eszközök szerepének, funkcióinak és egymáshoz való viszonyának megértése. |
 
 > 🧪 **Lab:** [Day 1 Lab – Packet Tracer Introduction](lab/LAB.md) (Packet Tracer, feladat megoldással)

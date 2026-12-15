@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 30 |
 | **Témakör** | Network Fundamentals – TCP vs UDP, Layer 4 |
-| **Forrás** | [Day 30 – TCP & UDP](https://www.youtube.com/watch?v=LIEACBqlntY) |
+| **Forrás** | [Day 30 – TCP & UDP](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni a Layer 4 feladatait, a portszámok és a session multiplexing szerepét, a TCP működését (fejléc, 3-way handshake, 4-way lezárás, sequencing/acknowledgment, flow control), az UDP jellemzőit, a TCP és UDP összehasonlítását, valamint a legfontosabb portszámokat. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Basics of Layer 4 · Port Numbers, Session Multiplexing · TCP Overview · TCP Header · Establishing TCP Connections: 3-way Handshake · Terminating TCP Connections: 4-way Handshake · TCP Sequencing/Acknowledgment · Flow Control · UDP · TCP/UDP Comparison · Important Port Numbers · Things we covered · Quiz 1–5

@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 23 |
 | **Témakör** | Network Access – EtherChannel (LACP, PAgP, statikus) |
-| **Forrás** | [Day 23 – EtherChannel](https://www.youtube.com/watch?v=xuo69Joy_Nc) |
+| **Forrás** | [Day 23 – EtherChannel](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni, miért kell az EtherChannel (oversubscription, STP-blokkolás), hogyan oszt el terhelést flow-alapon, ismerni a PAgP, LACP és statikus módokat és kombinációikat, a tagportokkal szemben támasztott követelményeket, valamint L2 és L3 EtherChannel konfigurálását és ellenőrzését. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Why EtherChannel is needed · EtherChannel intro · EtherChannel Load-Balancing · Load-Balancing verification and configuration · EtherChannel protocols – PAgP, LACP, Static · Configuration – PAgP · LACP · Static · Manually configure negotiation protocol · EtherChannel Requirements · Verification (show etherchannel summary / port-channel) · Layer 3 EtherChannel · Configuration/Verification command review · Quiz 1–3

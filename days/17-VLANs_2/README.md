@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 17 |
 | **Témakör** | Network Access – VLANs, Trunking (802.1Q) / IP Connectivity – Inter-VLAN routing |
-| **Forrás** | [Day 17 – VLANs (Part 2)](https://www.youtube.com/watch?v=Jl9OOzNaBDU) |
+| **Forrás** | [Day 17 – VLANs (Part 2)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni, mi a trunk port és miért kell, hogyan jelöli a 802.1Q a frame-ek VLAN-ját (TPID, PCP, DEI, VID mezők), mi a native VLAN, valamint trunk portok, engedélyezett VLAN-ok, native VLAN és a Router on a Stick (ROAS) konfigurálása. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Review of Topology · Trunk Ports · VLAN Tagging (ISL/802.1Q) · 802.1Q Tag (TPID, PCP, DEI, VID) · VLAN Ranges · Traffic over Trunk Ports · Native VLAN · Trunk Configuration · Modifying allowed VLANs · Native VLAN Configuration · Router on a Stick (ROAS) · ROAS Configuration · ROAS Review · Things we covered

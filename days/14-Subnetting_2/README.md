@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 14 |
 | **Témakör** | Network Fundamentals – IPv4 Addressing and Subnetting |
-| **Forrás** | [Day 14 – Subnetting (Part 2)](https://www.youtube.com/watch?v=IGhd-0di0Qo) |
+| **Forrás** | [Day 14 – Subnetting (Part 2)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Gyors (fejben végezhető) subnetting módszer elsajátítása: egy cím alhálózatának (hálózati cím, broadcast) meghatározása, alhálózatonkénti hosztszám kiszámítása, valamint B osztályú hálózatok felosztása a szükséges alhálózatszám alapján. |
 
 > **Videó fejezetei:** Day 13 Quiz Answer · Subnetting Trick · Subnetting Practice · Identify the subnet (network address) · Number of hosts per subnet (Class C) · Subnetting Class B Networks · What prefix length is appropriate? · Identify the subnet · Number of hosts per subnet (Class B)

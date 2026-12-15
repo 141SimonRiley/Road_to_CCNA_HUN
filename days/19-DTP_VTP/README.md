@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 19 |
 | **Témakör** | Network Access – Trunking (DTP), VLAN-kezelés (VTP) |
-| **Forrás** | [Day 19 – DTP/VTP](https://www.youtube.com/watch?v=JtQV_0Sjszg) |
+| **Forrás** | [Day 19 – DTP/VTP](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni, hogyan egyezteti a DTP a trunk/access módot és a trunk encapsulationt, ismerni a DTP módokat és a kombinációs táblázatot, a DTP letiltását, valamint a VTP működését (server, client, transparent, domain, revision number, verziók) és veszélyeit. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · DTP Intro · DTP Configuration · DTP Modes · DTP Mode Chart · Disabling DTP · Trunk Encapsulation Negotiation via DTP · VTP Intro · VTP Servers/Clients · VTP Demonstration/Configuration · VTP Transparent · VTP Version Configuration · VTP Summary · Things we covered

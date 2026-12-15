@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 5 |
 | **Témakör** | Network Access / Network Fundamentals |
-| **Forrás** | [Day 5 – Ethernet LAN Switching (Part 1)](https://www.youtube.com/watch?v=u2n762WG0Vo) |
+| **Forrás** | [Day 5 – Ethernet LAN Switching (Part 1)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Az Ethernet-keret felépítésének, a MAC-címek formátumának, a hexadecimális számrendszernek, valamint a switch MAC-tanulási, flooding- és forwarding-működésének megértése. |
 
 > **Videó fejezetei:** OSI Physical & Data Link review · LANs · PDUs review · Ethernet Frame (Preamble & SFD, Destination & Source, Type/Length, FCS) · MAC Addresses · Decimal & Hexadecimal · Unicast frames · MAC Address Table · Unknown Unicast / Flooding · Known Unicast / Forwarding · Review

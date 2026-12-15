@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 16 |
 | **Témakör** | Network Access – VLANs / Network Fundamentals – Switching |
-| **Forrás** | [Day 16 – VLANs (Part 1)](https://www.youtube.com/watch?v=cjFzOnm6u1g) |
+| **Forrás** | [Day 16 – VLANs (Part 1)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni, mi a LAN és a broadcast domain, miért kell a hálózatot szegmentálni, mi a különbség az L3 (alhálózat) és az L2 (VLAN) szegmentálás között, valamint VLAN-ok létrehozása, elnevezése és access portok hozzárendelése egy Cisco switchen. |
 
 > **Videó fejezetei:** VLANs Part 1 · What is a LAN? · LANs/Broadcast Domains · What is a VLAN? · Segmenting at Layer 3 (Subnets) · Segmenting at Layer 2 (VLANs) · VLANs Summary · VLAN Configuration · Things we covered

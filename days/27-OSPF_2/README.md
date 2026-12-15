@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 27 |
 | **Témakör** | IP Connectivity – OSPFv2 (cost, szomszédság) |
-| **Forrás** | [Day 27 – OSPF Part 2](https://www.youtube.com/watch?v=VtzfTA21ht0) |
+| **Forrás** | [Day 27 – OSPF Part 2](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni az OSPF cost számítását és módosítását (reference bandwidth, `ip ospf cost`, `bandwidth`), az OSPF szomszédság kialakulását és állapotait (Down, Init, 2-way, Exstart, Exchange, Loading, Full), az OSPF üzenettípusokat, a legfontosabb `show` parancsokat, valamint az interfész-szintű OSPF-konfigurációt és a `passive-interface default` használatát. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · OSPF Cost · Changing the reference bandwidth · OSPF Cost (cont.) · OSPF Cost summary · OSPF Neighbors · Neighbor states (Down, Init, 2-way, Exstart, Exchange, Loading, Full) · OSPF Neighbors summary · OSPF Message types chart · OSPF 'show' commands · OSPF Configuration (cont.) · Things we covered · Quiz 1–5

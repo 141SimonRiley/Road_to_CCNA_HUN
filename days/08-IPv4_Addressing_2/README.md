@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 8 |
 | **Témakör** | Network Fundamentals – IP Addressing / Device Configuration |
-| **Forrás** | [Day 8 – IPv4 Addressing (Part 2)](https://www.youtube.com/watch?v=FiAatRd84XI) |
+| **Forrás** | [Day 8 – IPv4 Addressing (Part 2)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Egy hálózat maximális hosztszámának, az első és utolsó használható címnek a kiszámítása, valamint IPv4-cím és interfészleírás konfigurálása Cisco routeren, és az eredmény ellenőrzése `show` parancsokkal. |
 
 > **Videó fejezetei:** IPv4 Address Classes review · Maximum hosts per network · First and Last Usable Address · `show ip interface brief` · IPv4 Address configuration · `show interfaces` · `show interfaces description` · Configuring interface descriptions · Topics we covered

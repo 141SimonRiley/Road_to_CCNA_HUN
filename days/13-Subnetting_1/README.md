@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 13 |
 | **Témakör** | Network Fundamentals – IPv4 Addressing and Subnetting |
-| **Forrás** | [Day 13 – Subnetting (Part 1)](https://www.youtube.com/watch?v=bQ8sdpGQu8c) |
+| **Forrás** | [Day 13 – Subnetting (Part 1)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni, miért pazarló a classful címzés, mi a CIDR, hogyan számolható ki egy alhálózat használható címeinek száma, mire jó a /31 és a /32, valamint egy C osztályú hálózat egyenlő méretű alhálózatokra bontása. |
 
 > **Videó fejezetei:** IPv4 Address Classes · IPv4 Address Assignment · CIDR · Number of usable addresses per subnet · CIDR: /31 · CIDR: /32 · CIDR Notation · Subnetting Scenario

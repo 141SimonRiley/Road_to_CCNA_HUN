@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 29 |
 | **Témakör** | IP Connectivity – First Hop Redundancy Protocols (HSRP, VRRP, GLBP) |
-| **Forrás** | [Day 29 – First Hop Redundancy Protocols](https://www.youtube.com/watch?v=43WnpwQMolo) |
+| **Forrás** | [Day 29 – First Hop Redundancy Protocols](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni, miért kell a default gateway redundanciája, hogyan működik egy FHRP (virtuális IP és MAC, active/standby, gratuitous ARP, preemption), összehasonlítani a HSRP, VRRP és GLBP protokollokat, valamint a HSRP konfigurálását és ellenőrzését. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · FHRP intro · FHRP summary · HSRP · VRRP · HSRP/VRRP chart · GLBP · HSRP/VRRP/GLBP chart · HSRP Configuration · Things we covered · Quiz 1–5

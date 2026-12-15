@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 4 |
 | **Témakör** | Network Fundamentals / Device Management |
-| **Forrás** | [Day 4 – Intro to the CLI](https://www.youtube.com/watch?v=IYbtai7Nu2g) |
+| **Forrás** | [Day 4 – Intro to the CLI](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | A Cisco IOS parancssori felületének (CLI) megismerése: csatlakozás konzolon, a CLI-módok közötti navigáció, az alapvető gyorsbillentyűk, jelszavak beállítása, valamint a running-config és startup-config kezelése. |
 
 > **Videó fejezetei:** What is the CLI? · Connecting to a Cisco device (console port, rollover cable) · Terminal emulator settings · User EXEC mode · Privileged EXEC mode · Shortcuts & context-sensitive help · Global configuration mode · enable password · running-config / startup-config · Saving the configuration · service password-encryption · enable secret · Canceling commands (`no`) · Review

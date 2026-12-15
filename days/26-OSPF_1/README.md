@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 26 |
 | **Témakör** | IP Connectivity – OSPFv2 (single area) |
-| **Forrás** | [Day 26 – OSPF Part 1](https://www.youtube.com/watch?v=pvuaoJ9YzoI) |
+| **Forrás** | [Day 26 – OSPF Part 1](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni a link state protokollok működését, az OSPF alapjait (LSA, LSDB, SPF, LSA flooding), az OSPF területeket (area, backbone, ABR, ASBR, intra-/inter-area route) és szabályaikat, valamint az OSPF alapkonfigurációját (`router ospf`, `network … area`, `passive-interface`, default route hirdetése, `show ip protocols`, router ID). |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Review – Types of Dynamic Routing Protocols · Review – How Link State Protocols work · OSPF intro · LSA Flooding · Basic Process of OSPF · OSPF Areas · OSPF Area Rules · Basic OSPF Configuration · passive-interface command · advertise a default route into OSPF · show ip protocols · Things we covered · Quiz 1–5

@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 28 |
 | **Témakör** | IP Connectivity – OSPFv2 (network típusok, DR/BDR, szomszédsági feltételek, LSA típusok) |
-| **Forrás** | [Day 28 – OSPF Part 3](https://www.youtube.com/watch?v=3ew26ujkiDI) |
+| **Forrás** | [Day 28 – OSPF Part 3](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megismerni a loopback interfészeket, az OSPF network típusokat (broadcast, point-to-point), a DR/BDR választást és az OSPF priority-t, a soros interfészek alapjait (clock rate, HDLC/PPP), a network típus kézi beállítását, az OSPF szomszédság feltételeit, valamint a CCNA-szintű LSA típusokat (1, 2, 5). |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Loopback Interfaces · OSPF Network Types · Broadcast network type · DR/BDR Election · OSPF Priority · Point-to-Point network type · Serial Interfaces · Serial Interfaces summary · Point-to-Point (cont.) · Manually configure OSPF Network type · Broadcast vs Point-to-Point chart · OSPF Neighbor Requirements · OSPF LSA Types · Things we covered · Quiz 1–5

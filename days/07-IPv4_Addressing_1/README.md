@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 7 |
 | **Témakör** | Network Fundamentals – IP Addressing |
-| **Forrás** | [Day 7 – IPv4 Addressing (Part 1)](https://www.youtube.com/watch?v=3ROdsfEUuhs) |
+| **Forrás** | [Day 7 – IPv4 Addressing (Part 1)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | A routing alapgondolatának, az IPv4-cím felépítésének, a bináris számrendszernek és az átváltásoknak, az IPv4-címosztályoknak, a netmasknak, valamint a hálózati és broadcast cím fogalmának megértése. |
 
 > **Videó fejezetei:** OSI Network Layer review · Intro to Routing · IPv4 Header · IPv4 Addresses · Decimal & Hexadecimal review · Binary number system · Binary ↔ Decimal conversion practice · Network & host portion · IPv4 Address Classes · Loopback Addresses · Netmasks · Network Address · Broadcast Address · Review

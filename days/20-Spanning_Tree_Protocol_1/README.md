@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 20 |
 | **Témakör** | Network Access – Spanning Tree Protocol (STP) |
-| **Forrás** | [Day 20 – Spanning Tree Protocol (Part 1)](https://www.youtube.com/watch?v=j-bK-EFt9cY) |
+| **Forrás** | [Day 20 – Spanning Tree Protocol (Part 1)](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni, miért kell redundancia és miért okoz a redundáns L2 hálózat hurkot (broadcast storm, MAC flapping), hogyan előzi meg ezt az STP, hogyan választja ki a root bridge-et (Bridge ID, priority, extended system ID), a root portokat (root cost, neighbor bridge ID, neighbor port ID), a designated és a non-designated (blocking) portokat. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Network Redundancy · Layer 2 Loops (Broadcast Storms) · STP Intro · Hubs, bridges, and switches · STP Demonstration · STP BPDUs, Root Bridge election · PVST, Extended System ID · STP Quiz 1–2 (Root Bridge) · Root Port selection (Root Cost, Neighbor Bridge ID, Neighbor Port ID) · STP Quiz 3–4 · Blocking Ports · Non-Designated Port selection · STP Process Summary · STP Quiz 5–6

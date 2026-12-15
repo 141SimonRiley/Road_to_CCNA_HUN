@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 2 |
 | **Témakör** | Network Fundamentals |
-| **Forrás** | [Day 2 – Interfaces and Cables](https://www.youtube.com/watch?v=ieTH5lVhNaY) |
+| **Forrás** | [Day 2 – Interfaces and Cables](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | A hálózati eszközök fizikai interfészeinek, az Ethernet-szabványoknak, a réz- (UTP) és optikai kábelek működésének, valamint a megfelelő kábeltípus kiválasztásának megértése. |
 
 > **Videó fejezetei:** Interfaces · Ethernet · Bits and bytes · Ethernet standards · UTP cables · 10BASE-T / 100BASE-TX pinouts · Straight-through & crossover · Auto MDI-X · 1000BASE-T / 10GBASE-T · Fiber-optic connections · Multimode & single-mode fiber · Fiber standards · UTP vs. fiber · Review

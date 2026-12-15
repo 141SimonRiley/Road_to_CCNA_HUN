@@ -4,7 +4,7 @@
 |---|---|
 | **Tananyag** | Jeremy's IT Lab – CCNA Day 24 |
 | **Témakör** | IP Connectivity – Dynamic Routing, Administrative Distance, Metric |
-| **Forrás** | [Day 24 – Dynamic Routing](https://www.youtube.com/watch?v=xSTgb8JLkvs) |
+| **Forrás** | [Day 24 – Dynamic Routing](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) |
 | **Tanulási cél** | Megérteni a dinamikus routing működését és előnyeit a statikussal szemben, a routing protokollok típusait (IGP/EGP, distance vector, link state, path vector), a metric és az ECMP fogalmát, az IGP-k metrikáit, az administrative distance (AD) szerepét és értékeit, valamint a floating static route-ot. |
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Network Topology · Network route/Host route · Dynamic routing · Dynamic vs Static routing · Dynamic routing summary · Dynamic routing protocol types · IGP/EGP algorithm types · Distance Vector · Link State · Metric · ECMP with Static Routes · IGP Metric chart · Administrative Distance · Configure AD of a Static Route · Floating Static Routes · Things we covered · Quiz 1–3
