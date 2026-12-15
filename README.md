@@ -18,9 +18,9 @@ a [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) ingyenes CCNA kurzus�
 
 ## 🎯 Kinek szól?
 
-- Akik a **Cisco CCNA** vizsgára készülnek, és magyarul is szeretnék átlátni az anyagot.
+- Akik a **Cisco CCNA** vizsgára készülnek
 - Akik **Jeremy's IT Lab** kurzusával haladnak, és kell mellé egy tömör, rendszerezett jegyzet.
-- Akik a vizsga után **Network Engineer** pályára készülnek: minden nap végén van gyakorlati és munkahelyi szempont is.
+- Akik a szeretnék a hálózati ismereteiket bővíteni.
 
 ## 📊 Haladás
 
