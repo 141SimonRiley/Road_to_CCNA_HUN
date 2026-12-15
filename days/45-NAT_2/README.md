@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Intro · Things we'll cover · Static NAT review · Dynamic NAT · NAT pool exhaustion · Dynamic NAT configuration · PAT (NAT Overload) · PAT configuration (pool) · PAT configuration (interface) · Command review · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 45 Lab – Dynamic NAT & PAT (dinamikus címfordítás)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -226,6 +228,8 @@ A **forrásportszám** alapján (ha ütközik, a router másik portot rendel).
 - **`overload`** = PAT.
 
 > **Kapcsolódó későbbi tananyag:** Day 46–47 – QoS · Day 53 – WAN Architectures (internetkapcsolatok) · Day 54 – Cloud.
+
+> 🧪 **Gyakorold:** [Day 45 Lab – Dynamic NAT & PAT (dinamikus címfordítás)](lab/LAB.md)
 
 ---
 

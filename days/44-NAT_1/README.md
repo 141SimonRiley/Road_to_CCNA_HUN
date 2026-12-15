@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Private IPv4 addresses · NAT intro · Static NAT · Static NAT configuration · Cisco NAT terminology · 'clear ip nat translation*' · 'show ip nat statistics' · Command review · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 44 Lab – Static NAT (statikus címfordítás)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -244,6 +246,8 @@ Az **outside local** és az **outside global**.
 - Static NAT 1:1 – nem spórol címet, de kívülről elérhetővé teszi a hosztot.
 
 > **Kapcsolódó későbbi tananyag:** Day 45 – Dynamic NAT, PAT · Day 53 – WAN Architectures · Day 35 – Extended ACLs.
+
+> 🧪 **Gyakorold:** [Day 44 Lab – Static NAT (statikus címfordítás)](lab/LAB.md)
 
 ---
 

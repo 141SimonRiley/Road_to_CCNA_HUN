@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · ARP review · Gratuitous ARP · DAI intro · ARP Poisoning · DAI operations · DAI configuration · 'show ip arp inspection interfaces' · DAI rate limiting · DAI optional checks · ARP ACLs · Command review · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 51 Lab – Dynamic ARP Inspection (dinamikus ARP-ellenőrzés)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -237,6 +239,8 @@ Az **ARP poisoning (ARP spoofing)** alapú MITM támadást.
 - Statikus címekhez **ARP ACL** kell.
 
 > **Kapcsolódó későbbi tananyag:** Day 52 – LAN Architectures · Day 48 – Security Fundamentals · Day 12 – Life of a Packet (ARP).
+
+> 🧪 **Gyakorold:** [Day 51 Lab – Dynamic ARP Inspection (dinamikus ARP-ellenőrzés)](lab/LAB.md)
 
 ---
 

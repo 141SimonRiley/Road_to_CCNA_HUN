@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · What are ACLs? · How ACLs work · Implicit 'deny' · ACL Types · Standard Numbered ACLs · Standard Named ACLs · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 34 Lab – Standard ACLs (standard hozzáférési listák)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -257,6 +259,8 @@ A hoszt-sor kerüljön **előre**.
 - In = routing **előtt**, out = routing **után**.
 
 > **Kapcsolódó későbbi tananyag:** Day 35 – Extended ACLs · Day 42 – SSH (VTY ACL) · Day 44–45 – NAT (ACL a forgalom kiválasztására) · Day 48 – Security Fundamentals.
+
+> 🧪 **Gyakorold:** [Day 34 Lab – Standard ACLs (standard hozzáférési listák)](lab/LAB.md)
 
 ---
 

@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · WAN Architectures intro · Leased Lines intro · Fiber connections intro · Internet VPNs intro · Leased Lines · MPLS · Internet connections · Internet: DSL · Internet: Cable · Redundant Internet connections · Internet VPNs · Site-to-Site VPNs (IPsec) · GRE over IPsec · DMVPN · Remote-Access VPNs · Site-to-Site vs Remote-Access · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 53 Lab – GRE Tunnels (GRE alagút)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -230,6 +232,8 @@ Melyik VPN típushoz kell kliensszoftver a felhasználó gépén?
 - **Site-to-site vs remote-access** különbségei.
 
 > **Kapcsolódó későbbi tananyag:** Day 54 – Virtualization & Cloud · Day 62 – SDN · Day 44–45 – NAT.
+
+> 🧪 **Gyakorold:** [Day 53 Lab – GRE Tunnels (GRE alagút)](lab/LAB.md)
 
 ---
 

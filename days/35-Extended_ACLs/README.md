@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Numbered ACLs w/ subcommands · Advantages of named ACL config mode · Resequencing ACLs · Matching based on Protocol · Matching based on Src/Dst IP · Extended ACL entry practice (1) · Matching TCP/UDP port numbers · Extended ACL entry practice (2) · Extended ACL example · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 35 Lab – Extended ACLs (kiterjesztett hozzáférési listák)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -291,6 +293,8 @@ A **forráshoz közel** (inbound a forrás felőli interfészen) – így a tilt
 - Named módban szerkeszthető, beszúrható és újrasorszámozható.
 
 > **Kapcsolódó későbbi tananyag:** Day 42 – SSH (VTY ACL) · Day 44–45 – NAT · Day 48–51 – Security (Port Security, DHCP Snooping, DAI).
+
+> 🧪 **Gyakorold:** [Day 35 Lab – Extended ACLs (kiterjesztett hozzáférési listák)](lab/LAB.md)
 
 ---
 

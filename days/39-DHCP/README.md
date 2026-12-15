@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Purpose of DHCP · Basic Functions of DHCP · 'ipconfig /release' (Windows) · 'ipconfig /renew' (Windows) · DHCP Discover message · DHCP Offer message · DHCP Request message · DHCP Ack message · DORA · DHCP Relay · DHCP Server configuration · DHCP Relay configuration · DHCP Client configuration · Command Summary · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 39 Lab – DHCP (dinamikus címkiosztás)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -269,6 +271,8 @@ Szerver **UDP 67**, kliens **UDP 68**.
 - Az `excluded-address` **globális** konfigurációs parancs.
 
 > **Kapcsolódó későbbi tananyag:** Day 38 – DNS · Day 44–45 – NAT · Day 50 – DHCP Snooping · Day 51 – Dynamic ARP Inspection.
+
+> 🧪 **Gyakorold:** [Day 39 Lab – DHCP (dinamikus címkiosztás)](lab/LAB.md)
 
 ---
 

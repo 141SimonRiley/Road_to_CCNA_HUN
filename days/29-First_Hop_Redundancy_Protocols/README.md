@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · FHRP intro · FHRP summary · HSRP · VRRP · HSRP/VRRP chart · GLBP · HSRP/VRRP/GLBP chart · HSRP Configuration · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 29 Lab – HSRP Configuration (HSRP beállítása)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -300,6 +302,8 @@ show glbp [brief]
 - **Preemption** nélkül a visszatérő router nem veszi vissza az aktív szerepet (kivéve VRRP).
 
 > **Kapcsolódó későbbi tananyag:** Day 30 – TCP & UDP · Day 39 – DHCP (a gateway kiosztása) · Day 52 – LAN Architectures.
+
+> 🧪 **Gyakorold:** [Day 29 Lab – HSRP Configuration (HSRP beállítása)](lab/LAB.md)
 
 ---
 

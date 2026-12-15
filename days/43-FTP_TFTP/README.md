@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · FTP & TFTP intro · TFTP · TFTP reliability · TFTP connections · TFTP TID · FTP · FTP control connections · FTP data connections – Active mode · Passive mode · FTP vs TFTP · IOS file systems · Upgrading Cisco IOS · Copying files (TFTP) · Copying files (FTP) · Command review · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 43 Lab – FTP & TFTP (fájlátvitel, IOS frissítés)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -264,6 +266,8 @@ Melyik paranccsal állítod be, hogy a router a `c2900-new.bin` image-ről indul
 - IOS frissítés: másolás flash-re → `boot system` → mentés → `reload`.
 
 > **Kapcsolódó későbbi tananyag:** Day 42 – SSH · Day 44–45 – NAT · Day 63 – konfigurációkezelő eszközök.
+
+> 🧪 **Gyakorold:** [Day 43 Lab – FTP & TFTP (fájlátvitel, IOS frissítés)](lab/LAB.md)
 
 ---
 

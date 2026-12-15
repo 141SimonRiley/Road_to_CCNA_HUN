@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · The importance of time · 'show logging' · Manual time configuration · Hardware Clock configuration · Time Zone configuration · Daylight Saving (Summer) Time · Manual time configuration review · Network Time Protocol intro · Reference clocks · NTP Hierarchy · NTP configuration · NTP Server mode · Symmetric Active mode · NTP authentication · NTP Command review · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 37 Lab – NTP (időszinkronizálás)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -289,6 +291,8 @@ ntp server 10.1.1.1 key 5
 - `ntp server` = kliens (és szerver), `ntp master` = saját óra, `ntp peer` = symmetric active.
 
 > **Kapcsolódó későbbi tananyag:** Day 41 – Syslog (időbélyegek) · Day 42 – SSH · Day 48 – Security Fundamentals.
+
+> 🧪 **Gyakorold:** [Day 37 Lab – NTP (időszinkronizálás)](lab/LAB.md)
 
 ---
 

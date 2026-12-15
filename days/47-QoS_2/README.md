@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Classification · PCP/CoS · IP ToS byte · IP Precedence · DSCP · DF / EF · AF · AF summary chart · CS · RFC 4594 · Trust boundaries · Queuing/Congestion management · Shaping and Policing · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 47 Lab – QoS (alapvető QoS konfiguráció)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -247,6 +249,8 @@ Mi a különbség a shaping és a policing között a túllépő forgalom kezel�
 - **Shaping késleltet, policing eldob.**
 
 > **Kapcsolódó későbbi tananyag:** Day 48 – Security Fundamentals · Day 53 – WAN (MPLS, QoS a szolgáltatónál) · Day 56–58 – Wireless.
+
+> 🧪 **Gyakorold:** [Day 47 Lab – QoS (alapvető QoS konfiguráció)](lab/LAB.md)
 
 ---
 

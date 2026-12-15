@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Network Topology · Switch configuration (1) · Switch configuration (2) · WLC Initial Setup (CLI) · Accessing the WLC GUI · WLC Configuration · WLC Ports/Interfaces · WLC Configuration (Interfaces) · WLC Configuration (WLANs) · Connecting clients · Examining further settings/info · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 58 Lab – Wireless LANs (WLC és WLAN beállítása)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -239,6 +241,8 @@ Melyik QoS szintet állítod be egy hang (voice) WLAN-ra?
 - QoS profilok: **Platinum > Gold > Silver > Bronze**.
 
 > **Kapcsolódó későbbi tananyag:** Day 59 – Network Automation · Day 62 – SDN (Catalyst Center) · Day 23 – EtherChannel.
+
+> 🧪 **Gyakorold:** [Day 58 Lab – Wireless LANs (WLC és WLAN beállítása)](lab/LAB.md)
 
 ---
 

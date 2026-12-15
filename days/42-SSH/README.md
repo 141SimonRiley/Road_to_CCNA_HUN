@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Console port security – 'login' · Console port security – 'login local' · L2 Switch Management IP · Telnet · Telnet configuration · SSH · SSH configuration – SSH support · SSH configuration – RSA keys · SSH configuration – VTY lines · SSH configuration summary · Command summary · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 42 Lab – SSH (biztonságos távoli elérés)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -256,6 +258,8 @@ line vty 0 15
 - Az L2 switch a **`ip default-gateway`**-t használja.
 
 > **Kapcsolódó későbbi tananyag:** Day 43 – FTP/TFTP · Day 48 – Security Fundamentals (AAA) · Day 34 – Standard ACLs.
+
+> 🧪 **Gyakorold:** [Day 42 Lab – SSH (biztonságos távoli elérés)](lab/LAB.md)
 
 ---
 

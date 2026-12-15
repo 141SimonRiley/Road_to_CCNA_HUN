@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Syslog intro · Syslog message format · Syslog severity levels · Syslog message examples · Logging locations · Syslog configuration · 'terminal monitor' · 'logging synchronous' · timestamps / sequence-numbers · Syslog command summary · Syslog vs SNMP · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 41 Lab – Syslog (naplózás)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -265,6 +267,8 @@ Mi a 4-es és a 6-os szint neve?
 - Syslog szerver: **UDP 514**, szintje: **`logging trap`**.
 
 > **Kapcsolódó későbbi tananyag:** Day 42 – SSH (VTY, `terminal monitor`) · Day 37 – NTP · Day 40 – SNMP.
+
+> 🧪 **Gyakorold:** [Day 41 Lab – Syslog (naplózás)](lab/LAB.md)
 
 ---
 

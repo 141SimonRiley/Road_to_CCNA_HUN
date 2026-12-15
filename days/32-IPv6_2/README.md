@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · EUI-64 · EUI-64 Conversion practice · EUI-64 Configuration · EUI-64: Why convert the 7th bit? · Global Unicast addresses · Unique Local addresses · Link Local addresses · Multicast addresses · Multicast address Scopes · Anycast addresses · Other IPv6 addresses · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 32 Lab – IPv6 Configuration Part 2 (EUI-64, link-local, statikus route)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -284,6 +286,8 @@ Melyik címtípus esetén kapja a csomagot a több azonos című eszköz közül
 - IPv6-ban **nincs broadcast**.
 
 > **Kapcsolódó későbbi tananyag:** Day 33 – IPv6 Part 3 (fejléc, solicited-node multicast, NDP, SLAAC, statikus route-ok) · Day 26–28 – OSPF (multicast címek) · Day 44 – NAT.
+
+> 🧪 **Gyakorold:** [Day 32 Lab – IPv6 Configuration Part 2 (EUI-64, link-local, statikus route)](lab/LAB.md)
 
 ---
 

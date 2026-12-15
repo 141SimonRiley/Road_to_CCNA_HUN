@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · IPv6 Address Representation · IPv6 Header (Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop Limit, Source/Destination) · Solicited-Node Multicast addresses · Neighbor Discovery Protocol (NDP) · NS · NA · IPv6 Neighbor Table · RS/RA · SLAAC · Duplicate Address Detection (DAD) · IPv6 Static Routing · Link-Local Next Hops · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 33 Lab – IPv6 Static Routes (IPv6 statikus route-ok)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -322,6 +324,8 @@ Link-local next hopnál a **kimenő interfész** is kell: `ipv6 route ::/0 g0/0 
 - IPv6 statikus route **link-local** next hoppal **csak interfésszel** együtt.
 
 > **Kapcsolódó későbbi tananyag:** Day 34–35 – ACL-ek · Day 39 – DHCP (DHCPv6 említés) · Day 46–47 – QoS (Traffic Class/DSCP).
+
+> 🧪 **Gyakorold:** [Day 33 Lab – IPv6 Static Routes (IPv6 statikus route-ok)](lab/LAB.md)
 
 ---
 

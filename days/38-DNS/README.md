@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Purpose of DNS · 'ipconfig /all' (Windows) · 'nslookup' (Windows) · Wireshark capture (nslookup) · DNS Cache · Host file · DNS in Cisco IOS · DNS configuration · DNS demo 1–2 · DNS configuration (cont.) · Command review · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 38 Lab – DNS (névfeloldás)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -274,6 +276,8 @@ A bejegyzést a router **DNS-ből tanulta** (cache), nem kézzel állították b
 - Cisco: `ip dns server` (szerver), `ip host` (helyi bejegyzés), `ip name-server` (felsőbb szerver).
 
 > **Kapcsolódó későbbi tananyag:** Day 39 – DHCP (DNS szerver kiosztása) · Day 42 – SSH (`ip domain name` kell az RSA kulcshoz) · Day 35 – Extended ACLs (UDP 53 szűrése).
+
+> 🧪 **Gyakorold:** [Day 38 Lab – DNS (névfeloldás)](lab/LAB.md)
 
 ---
 

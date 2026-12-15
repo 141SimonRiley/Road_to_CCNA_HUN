@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · DHCP Snooping intro · DHCP Starvation attack · DHCP Poisoning attack · DHCP messages · DHCP Snooping operations · DHCP Snooping configuration · DHCP Snooping rate-limiting · DHCP Option 82 (Information Option) · Command review · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 50 Lab – DHCP Snooping](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -215,6 +217,8 @@ A port **err-disabled** lesz.
 - Rate-limit túllépése → **err-disabled**.
 
 > **Kapcsolódó későbbi tananyag:** Day 51 – Dynamic ARP Inspection · Day 39 – DHCP · Day 49 – Port Security.
+
+> 🧪 **Gyakorold:** [Day 50 Lab – DHCP Snooping](lab/LAB.md)
 
 ---
 

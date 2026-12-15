@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · IPv5 · Hexadecimal review · Binary to Hex practice 1–3 · Hex to Binary practice 1–3 · Why IPv6? · IPv6 intro · IPv6 Address Abbreviation · Expanding Abbreviated IPv6 Addresses · Identifying the IPv6 Prefix · Configuring IPv6 Addresses · Things we covered · Quiz 1–3
 
+> 🧪 **Lab:** [Day 31 Lab – IPv6 Configuration Part 1 (dual-stack hálózat)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -275,6 +277,8 @@ Mi a prefix? `2001:DB8:AB12:3C4D:1::7 /60`
 - Router IPv6 routinghoz **`ipv6 unicast-routing`** kell.
 
 > **Kapcsolódó későbbi tananyag:** Day 32 – IPv6 Part 2 (EUI-64, címtípusok) · Day 33 – IPv6 Part 3 (fejléc, NDP, SLAAC, statikus route-ok) · Day 44–45 – NAT.
+
+> 🧪 **Gyakorold:** [Day 31 Lab – IPv6 Configuration Part 1 (dual-stack hálózat)](lab/LAB.md)
 
 ---
 

@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · IP Phones · Voice VLAN configuration · Power over Ethernet (PoE) · QoS intro · Queuing · TCP global synchronization · Random Early Detection (RED) · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 46 Lab – Voice VLANs (hang VLAN)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -216,6 +218,8 @@ Tail drop miatt sok TCP kapcsolat egyszerre csökkenti, majd növeli a küldési
 - **Tail drop → TCP global synchronization → RED/WRED** megoldás.
 
 > **Kapcsolódó későbbi tananyag:** Day 47 – QoS Part 2 (osztályozás, jelölés, DSCP, shaping/policing) · Day 36 – CDP/LLDP · Day 16–18 – VLAN-ok.
+
+> 🧪 **Gyakorold:** [Day 46 Lab – Voice VLANs (hang VLAN)](lab/LAB.md)
 
 ---
 

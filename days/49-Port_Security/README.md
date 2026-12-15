@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · Port Security intro · Why port security? · Enabling port security · 'show port-security interface' · Manually re-enable a disabled interface · ErrDisable Recovery · Violation modes · Restrict · Protect · Secure MAC Address aging · Sticky secure MAC addresses · MAC address table · Command review · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 49 Lab – Port Security (portbiztonság)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -284,6 +286,8 @@ A dinamikusan tanult secure címeket **beírja a running-configba**, így menté
 - **Sticky** = tanult címek a konfigurációban.
 
 > **Kapcsolódó későbbi tananyag:** Day 50 – DHCP Snooping · Day 51 – Dynamic ARP Inspection · Day 21 – err-disabled (BPDU Guard).
+
+> 🧪 **Gyakorold:** [Day 49 Lab – Port Security (portbiztonság)](lab/LAB.md)
 
 ---
 

@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · SNMP intro · SNMP operations · SNMP components · SNMP OIDs · SNMP versions · SNMP messages (Read, Write, Notification, Response) · SNMPv2c configuration · Wireshark capture (trap) · SNMP summary · Quiz 1–5
 
+> 🧪 **Lab:** [Day 40 Lab – SNMP (hálózatfelügyelet)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -240,6 +242,8 @@ A **MIB** az eszköz által kezelt változók (objektumok) gyűjteménye/strukt�
 - Csak az **SNMPv3** biztonságos (titkosítás, hitelesítés).
 
 > **Kapcsolódó későbbi tananyag:** Day 41 – Syslog · Day 42 – SSH · Day 59–62 – Network Automation, REST API, SDN.
+
+> 🧪 **Gyakorold:** [Day 40 Lab – SNMP (hálózatfelügyelet)](lab/LAB.md)
 
 ---
 

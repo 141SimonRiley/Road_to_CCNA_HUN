@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · L2 Discovery Protocols intro · CDP intro · CDP verification ('show' commands) · CDP configuration · LLDP intro · LLDP configuration · LLDP verification ('show' commands) · CDP Wireshark capture · LLDP Wireshark capture · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 36 Lab – CDP & LLDP (szomszédfelderítés)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -283,6 +285,8 @@ Biztonsági okból a G0/10 (vendég végeszköz) felé ki akarod kapcsolni a CDP
 - `show … neighbors detail` → a szomszéd **IP-címe** és **IOS verziója**.
 
 > **Kapcsolódó későbbi tananyag:** Day 46 – QoS Part 1 (Voice VLAN, IP telefonok) · Day 48 – Security Fundamentals.
+
+> 🧪 **Gyakorold:** [Day 36 Lab – CDP & LLDP (szomszédfelderítés)](lab/LAB.md)
 
 ---
 

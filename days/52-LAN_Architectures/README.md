@@ -9,6 +9,8 @@
 
 > **Videó fejezetei:** Introduction · Things we'll cover · LAN Architectures intro · Common terminologies – Star · Full Mesh · Partial Mesh · 2-tier Campus LAN Design · 3-tier Campus LAN Design · Spine-Leaf architecture · SOHO networks · Things we covered · Quiz 1–5
 
+> 🧪 **Lab:** [Day 52 Lab – STP & HSRP Synchronization (STP és HSRP összehangolása)](lab/LAB.md) (Packet Tracer, feladat megoldással)
+
 ---
 
 ## Tartalom
@@ -224,6 +226,8 @@ A **core** rétegben – a lehető **leggyorsabb** továbbítás a cél.
 - SOHO = minden egy eszközben.
 
 > **Kapcsolódó későbbi tananyag:** Day 53 – WAN Architectures · Day 54 – Virtualization & Cloud · Day 62 – SDN (SD-Access).
+
+> 🧪 **Gyakorold:** [Day 52 Lab – STP & HSRP Synchronization (STP és HSRP összehangolása)](lab/LAB.md)
 
 ---
 
