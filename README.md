@@ -39,7 +39,7 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 | Day 18 | [VLANs (Part 3) – VLAN-ok 3.](days/18-VLANs_3/README.md) | ✅ | 🔜 |
 | Day 19 | [DTP / VTP – DTP és VTP](days/19-DTP_VTP/README.md) | ✅ | 🔜 |
 | Day 20 | [Spanning Tree Protocol (Part 1) – Feszítőfa-protokoll 1.](days/20-Spanning_Tree_Protocol_1/README.md) | ✅ | 🔜 |
-| Day 21 | [Spanning Tree Protocol (Part 2) – Feszítőfa-protokoll 2.](days/21-Spanning_Tree_Protocol_2/README.md) | ✅ | 🔜 |
+| Day 21 | [Spanning Tree Protocol (Part 2) + STP Toolkit – Feszítőfa-protokoll 2. és STP-eszköztár](days/21-Spanning_Tree_Protocol_2/README.md) | ✅ | 🔜 |
 | Day 22 | [Rapid Spanning Tree Protocol – Gyors feszítőfa-protokoll](days/22-Rapid_Spanning_Tree_Protocol/README.md) | 🔜 | 🔜 |
 | Day 23 | [EtherChannel – Portösszevonás](days/23-EtherChannel/README.md) | 🔜 | 🔜 |
 | Day 24 | [Dynamic Routing – Dinamikus routing](days/24-Dynamic_Routing/README.md) | 🔜 | 🔜 |
