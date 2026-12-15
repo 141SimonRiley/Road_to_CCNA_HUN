@@ -13,6 +13,11 @@ a [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) ingyenes CCNA kurzus�
 
 </div>
 
+> [!TIP]
+> **📍 Itt tartok:** ✅ utolsó kész nap: [Day 30 · TCP & UDP – TCP és UDP](days/30-TCP_UDP/README.md)  
+> ⏭️ következő: [Day 31 · IPv6 (Part 1) – IPv6 1.](days/31-IPv6_1/README.md)  
+> 🧪 még hiányzó lab: Day 29, Day 30
+
 > [!NOTE]
 > A jegyzetek a saját szavaimmal készültek, tanulási segédletként. Nem helyettesítik az eredeti kurzust, nézd meg mellé a videókat is!
 
@@ -68,75 +73,120 @@ Egy nap anyaga így áll össze a legjobban:
 
 ## 📚 Tartalom
 
-A napok a kurzus sorrendjében követik egymást, érdemes így, sorban haladni. A **Témakör** oszlop mutatja, hogy az adott nap a CCNA vizsgatematika melyik fő részéhez tartozik:
+A napok a kurzus sorrendjében, 10 naponként csoportosítva. Kattints egy blokkra a lenyitáshoz, a folyamatban lévő blokk alapból nyitva van.
 
-🌐 Alapok (Network Fundamentals) · 🔀 Hozzáférés (Network Access) · 🧭 Routing (IP Connectivity) · 🛠️ Szolgáltatások (IP Services) · 🔒 Biztonság (Security Fundamentals) · 🤖 Automatizálás (Automation and Programmability)
+Témakör jelölése: 🌐 Alapok · 🔀 Hozzáférés · 🧭 Routing · 🛠️ Szolgáltatások · 🔒 Biztonság · 🤖 Automatizálás
 
-| Nap | Téma | Témakör | Jegyzet | Lab |
-|---|---|---|:---:|:---:|
-| Day 1 | [Network Devices – Hálózati eszközök](days/01-Network-Devices/README.md) | 🌐 Alapok | ✅ | [✅](days/01-Network-Devices/lab/LAB.md) |
-| Day 2 | [Interfaces and Cables – Interfészek és kábelek](days/02-Interfaces_and_Cables/README.md) | 🌐 Alapok | ✅ | [✅](days/02-Interfaces_and_Cables/lab/LAB.md) |
-| Day 3 | [OSI Model & TCP/IP Suite – OSI modell és TCP/IP](days/03-OSI_Modell_TCP_IP/README.md) | 🌐 Alapok | ✅ | [✅](days/03-OSI_Modell_TCP_IP/lab/LAB.md) |
-| Day 4 | [Intro to the CLI – Bevezetés a parancssori felületbe](days/04-Intro_to_the_CLI/README.md) | 🌐 Alapok | ✅ | [✅](days/04-Intro_to_the_CLI/lab/LAB.md) |
-| Day 5 | [Ethernet LAN Switching (Part 1) – Ethernet LAN-kapcsolás 1.](days/05-Ethernet_LAN_Switching_1/README.md) | 🔀 Hozzáférés | ✅ | ➖ |
-| Day 6 | [Ethernet LAN Switching (Part 2) – Ethernet LAN-kapcsolás 2.](days/06-Ethernet_LAN_Switching_2/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/06-Ethernet_LAN_Switching_2/lab/LAB.md) |
-| Day 7 | [IPv4 Addressing (Part 1) – IPv4-címzés 1.](days/07-IPv4_Addressing_1/README.md) | 🌐 Alapok | ✅ | ➖ |
-| Day 8 | [IPv4 Addressing (Part 2) – IPv4-címzés 2.](days/08-IPv4_Addressing_2/README.md) | 🌐 Alapok | ✅ | [✅](days/08-IPv4_Addressing_2/lab/LAB.md) |
-| Day 9 | [Switch Interfaces – Switch interfészek](days/09-Switch_Interfaces/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/09-Switch_Interfaces/lab/LAB.md) |
-| Day 10 | [The IPv4 Header – Az IPv4-fejléc](days/10-IPv4_Header/README.md) | 🌐 Alapok | ✅ | ➖ |
-| Day 11 | [Routing Fundamentals & Static Routing – Útválasztási alapok és statikus routing](days/11-Routing_Fundamentals/README.md) | 🧭 Routing | ✅ | [✅](days/11-Routing_Fundamentals/lab/LAB.md) |
-| Day 12 | [The Life of a Packet – Egy csomag útja](days/12-Life_of_a_Packet/README.md) | 🧭 Routing | ✅ | [✅](days/12-Life_of_a_Packet/lab/LAB.md) |
-| Day 13 | [Subnetting (Part 1) – Alhálózatokra bontás 1.](days/13-Subnetting_1/README.md) | 🌐 Alapok | ✅ | ➖ |
-| Day 14 | [Subnetting (Part 2) – Alhálózatokra bontás 2.](days/14-Subnetting_2/README.md) | 🌐 Alapok | ✅ | ➖ |
-| Day 15 | [Subnetting (Part 3 – VLSM) – Alhálózatokra bontás 3. – VLSM](days/15-Subnetting_3_VLSM/README.md) | 🌐 Alapok | ✅ | [✅](days/15-Subnetting_3_VLSM/lab/LAB.md) |
-| Day 16 | [VLANs (Part 1) – VLAN-ok 1.](days/16-VLANs_1/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/16-VLANs_1/lab/LAB.md) |
-| Day 17 | [VLANs (Part 2) – VLAN-ok 2.](days/17-VLANs_2/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/17-VLANs_2/lab/LAB.md) |
-| Day 18 | [VLANs (Part 3) – VLAN-ok 3.](days/18-VLANs_3/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/18-VLANs_3/lab/LAB.md) |
-| Day 19 | [DTP / VTP – DTP és VTP](days/19-DTP_VTP/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/19-DTP_VTP/lab/LAB.md) |
-| Day 20 | [Spanning Tree Protocol (Part 1) – Feszítőfa-protokoll 1.](days/20-Spanning_Tree_Protocol_1/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/20-Spanning_Tree_Protocol_1/lab/LAB.md) |
-| Day 21 | [Spanning Tree Protocol (Part 2) + STP Toolkit – Feszítőfa-protokoll 2. és STP-eszköztár](days/21-Spanning_Tree_Protocol_2/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/21-Spanning_Tree_Protocol_2/lab/LAB.md) |
-| Day 22 | [Rapid Spanning Tree Protocol – Gyors feszítőfa-protokoll](days/22-Rapid_Spanning_Tree_Protocol/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/22-Rapid_Spanning_Tree_Protocol/lab/LAB.md) |
-| Day 23 | [EtherChannel – Portösszevonás](days/23-EtherChannel/README.md) | 🔀 Hozzáférés | ✅ | [✅](days/23-EtherChannel/lab/LAB.md) |
-| Day 24 | [Dynamic Routing – Dinamikus routing](days/24-Dynamic_Routing/README.md) | 🧭 Routing | ✅ | [✅](days/24-Dynamic_Routing/lab/LAB.md) |
-| Day 25 | [RIP & EIGRP – RIP és EIGRP](days/25-RIP_EIGRP/README.md) | 🧭 Routing | ✅ | [✅](days/25-RIP_EIGRP/lab/LAB.md) |
-| Day 26 | [OSPF (Part 1) – OSPF 1.](days/26-OSPF_1/README.md) | 🧭 Routing | ✅ | [✅](days/26-OSPF_1/lab/LAB.md) |
-| Day 27 | [OSPF (Part 2) – OSPF 2.](days/27-OSPF_2/README.md) | 🧭 Routing | ✅ | [✅](days/27-OSPF_2/lab/LAB.md) |
-| Day 28 | [OSPF (Part 3) – OSPF 3.](days/28-OSPF_3/README.md) | 🧭 Routing | ✅ | [✅](days/28-OSPF_3/lab/LAB.md) |
-| Day 29 | [First Hop Redundancy Protocols – Átjáró-redundancia protokollok](days/29-First_Hop_Redundancy_Protocols/README.md) | 🧭 Routing | ✅ | 🔜 |
-| Day 30 | [TCP & UDP – TCP és UDP](days/30-TCP_UDP/README.md) | 🌐 Alapok | ✅ | 🔜 |
-| Day 31 | [IPv6 (Part 1) – IPv6 1.](days/31-IPv6_1/README.md) | 🌐 Alapok | 🔜 | 🔜 |
-| Day 32 | [IPv6 (Part 2) – IPv6 2.](days/32-IPv6_2/README.md) | 🌐 Alapok | 🔜 | 🔜 |
-| Day 33 | [IPv6 (Part 3) – IPv6 3.](days/33-IPv6_3/README.md) | 🌐 Alapok | 🔜 | 🔜 |
-| Day 34 | [Standard ACLs – Standard hozzáférési listák](days/34-Standard_ACLs/README.md) | 🔒 Biztonság | 🔜 | 🔜 |
-| Day 35 | [Extended ACLs – Kiterjesztett hozzáférési listák](days/35-Extended_ACLs/README.md) | 🔒 Biztonság | 🔜 | 🔜 |
-| Day 36 | [CDP & LLDP – CDP és LLDP](days/36-CDP_LLDP/README.md) | 🔀 Hozzáférés | 🔜 | 🔜 |
-| Day 37 | [NTP – Időszinkronizálás](days/37-NTP/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 38 | [DNS – Névfeloldás](days/38-DNS/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 39 | [DHCP – Dinamikus címkiosztás](days/39-DHCP/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 40 | [SNMP – Hálózatfelügyelet](days/40-SNMP/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 41 | [Syslog – Naplózás](days/41-Syslog/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 42 | [SSH – Biztonságos távoli elérés](days/42-SSH/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 43 | [FTP & TFTP – Fájlátvitel](days/43-FTP_TFTP/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 44 | [NAT (Part 1) – Címfordítás 1.](days/44-NAT_1/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 45 | [NAT (Part 2) – Címfordítás 2.](days/45-NAT_2/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 46 | [QoS (Part 1) – Szolgáltatásminőség 1. (Voice VLAN)](days/46-QoS_1/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 47 | [QoS (Part 2) – Szolgáltatásminőség 2.](days/47-QoS_2/README.md) | 🛠️ Szolgáltatások | 🔜 | 🔜 |
-| Day 48 | [Security Fundamentals – Biztonsági alapok](days/48-Security_Fundamentals/README.md) | 🔒 Biztonság | 🔜 | 🔜 |
-| Day 49 | [Port Security – Portbiztonság](days/49-Port_Security/README.md) | 🔒 Biztonság | 🔜 | 🔜 |
-| Day 50 | [DHCP Snooping – DHCP Snooping](days/50-DHCP_Snooping/README.md) | 🔒 Biztonság | 🔜 | 🔜 |
-| Day 51 | [Dynamic ARP Inspection – Dinamikus ARP-ellenőrzés](days/51-Dynamic_ARP_Inspection/README.md) | 🔒 Biztonság | 🔜 | 🔜 |
-| Day 52 | [LAN Architectures – LAN-architektúrák](days/52-LAN_Architectures/README.md) | 🌐 Alapok | 🔜 | 🔜 |
-| Day 53 | [WAN Architectures – WAN-architektúrák](days/53-WAN_Architectures/README.md) | 🌐 Alapok | 🔜 | 🔜 |
-| Day 54 | [Virtualization & Cloud – Virtualizáció és felhő](days/54-Virtualization_and_Cloud/README.md) | 🌐 Alapok | 🔜 | 🔜 |
-| Day 55 | [Wireless Fundamentals – Vezeték nélküli alapok](days/55-Wireless_Fundamentals/README.md) | 🌐 Alapok | 🔜 | ➖ |
-| Day 56 | [Wireless Architectures – Vezeték nélküli architektúrák](days/56-Wireless_Architectures/README.md) | 🔀 Hozzáférés | 🔜 | ➖ |
-| Day 57 | [Wireless Security – Vezeték nélküli biztonság](days/57-Wireless_Security/README.md) | 🔒 Biztonság | 🔜 | ➖ |
-| Day 58 | [Wireless Configuration – Vezeték nélküli konfiguráció](days/58-Wireless_Configuration/README.md) | 🔀 Hozzáférés | 🔜 | 🔜 |
-| Day 59 | [Intro to Network Automation – Bevezetés a hálózatautomatizálásba](days/59-Network_Automation/README.md) | 🤖 Automatizálás | 🔜 | ➖ |
-| Day 60 | [JSON, XML & YAML – Adatformátumok](days/60-JSON_XML_YAML/README.md) | 🤖 Automatizálás | 🔜 | ➖ |
-| Day 61 | [REST APIs – REST API-k](days/61-REST_APIs/README.md) | 🤖 Automatizálás | 🔜 | ➖ |
-| Day 62 | [Software-Defined Networking – Szoftveresen definiált hálózatok](days/62-Software_Defined_Networking/README.md) | 🤖 Automatizálás | 🔜 | ➖ |
-| Day 63 | [Ansible, Puppet & Chef – Konfigurációkezelő eszközök](days/63-Ansible_Puppet_Chef/README.md) | 🤖 Automatizálás | 🔜 | ➖ |
+<details>
+<summary><b>✅ Day 1–10</b> · Alapok, CLI, Ethernet, IPv4 · Jegyzet 10/10 · Lab 7/7</summary>
+
+| Nap | Téma | Jegyzet | Lab |
+|---|---|:---:|:---:|
+| 🌐 1 | [Network Devices – Hálózati eszközök](days/01-Network-Devices/README.md) | ✅ | [✅](days/01-Network-Devices/lab/LAB.md) |
+| 🌐 2 | [Interfaces and Cables – Interfészek és kábelek](days/02-Interfaces_and_Cables/README.md) | ✅ | [✅](days/02-Interfaces_and_Cables/lab/LAB.md) |
+| 🌐 3 | [OSI Model & TCP/IP Suite – OSI modell és TCP/IP](days/03-OSI_Modell_TCP_IP/README.md) | ✅ | [✅](days/03-OSI_Modell_TCP_IP/lab/LAB.md) |
+| 🌐 4 | [Intro to the CLI – Bevezetés a parancssori felületbe](days/04-Intro_to_the_CLI/README.md) | ✅ | [✅](days/04-Intro_to_the_CLI/lab/LAB.md) |
+| 🔀 5 | [Ethernet LAN Switching (Part 1) – Ethernet LAN-kapcsolás 1.](days/05-Ethernet_LAN_Switching_1/README.md) | ✅ | ➖ |
+| 🔀 6 | [Ethernet LAN Switching (Part 2) – Ethernet LAN-kapcsolás 2.](days/06-Ethernet_LAN_Switching_2/README.md) | ✅ | [✅](days/06-Ethernet_LAN_Switching_2/lab/LAB.md) |
+| 🌐 7 | [IPv4 Addressing (Part 1) – IPv4-címzés 1.](days/07-IPv4_Addressing_1/README.md) | ✅ | ➖ |
+| 🌐 8 | [IPv4 Addressing (Part 2) – IPv4-címzés 2.](days/08-IPv4_Addressing_2/README.md) | ✅ | [✅](days/08-IPv4_Addressing_2/lab/LAB.md) |
+| 🔀 9 | [Switch Interfaces – Switch interfészek](days/09-Switch_Interfaces/README.md) | ✅ | [✅](days/09-Switch_Interfaces/lab/LAB.md) |
+| 🌐 10 | [The IPv4 Header – Az IPv4-fejléc](days/10-IPv4_Header/README.md) | ✅ | ➖ |
+
+</details>
+
+<details>
+<summary><b>✅ Day 11–20</b> · Routing, subnetting, VLAN, STP · Jegyzet 10/10 · Lab 8/8</summary>
+
+| Nap | Téma | Jegyzet | Lab |
+|---|---|:---:|:---:|
+| 🧭 11 | [Routing Fundamentals & Static Routing – Útválasztási alapok és statikus routing](days/11-Routing_Fundamentals/README.md) | ✅ | [✅](days/11-Routing_Fundamentals/lab/LAB.md) |
+| 🧭 12 | [The Life of a Packet – Egy csomag útja](days/12-Life_of_a_Packet/README.md) | ✅ | [✅](days/12-Life_of_a_Packet/lab/LAB.md) |
+| 🌐 13 | [Subnetting (Part 1) – Alhálózatokra bontás 1.](days/13-Subnetting_1/README.md) | ✅ | ➖ |
+| 🌐 14 | [Subnetting (Part 2) – Alhálózatokra bontás 2.](days/14-Subnetting_2/README.md) | ✅ | ➖ |
+| 🌐 15 | [Subnetting (Part 3 – VLSM) – Alhálózatokra bontás 3. – VLSM](days/15-Subnetting_3_VLSM/README.md) | ✅ | [✅](days/15-Subnetting_3_VLSM/lab/LAB.md) |
+| 🔀 16 | [VLANs (Part 1) – VLAN-ok 1.](days/16-VLANs_1/README.md) | ✅ | [✅](days/16-VLANs_1/lab/LAB.md) |
+| 🔀 17 | [VLANs (Part 2) – VLAN-ok 2.](days/17-VLANs_2/README.md) | ✅ | [✅](days/17-VLANs_2/lab/LAB.md) |
+| 🔀 18 | [VLANs (Part 3) – VLAN-ok 3.](days/18-VLANs_3/README.md) | ✅ | [✅](days/18-VLANs_3/lab/LAB.md) |
+| 🔀 19 | [DTP / VTP – DTP és VTP](days/19-DTP_VTP/README.md) | ✅ | [✅](days/19-DTP_VTP/lab/LAB.md) |
+| 🔀 20 | [Spanning Tree Protocol (Part 1) – Feszítőfa-protokoll 1.](days/20-Spanning_Tree_Protocol_1/README.md) | ✅ | [✅](days/20-Spanning_Tree_Protocol_1/lab/LAB.md) |
+
+</details>
+
+<details open>
+<summary><b>🚧 Day 21–30</b> · STP, EtherChannel, OSPF, FHRP, TCP/UDP · Jegyzet 10/10 · Lab 8/10</summary>
+
+| Nap | Téma | Jegyzet | Lab |
+|---|---|:---:|:---:|
+| 🔀 21 | [Spanning Tree Protocol (Part 2) + STP Toolkit – Feszítőfa-protokoll 2. és STP-eszköztár](days/21-Spanning_Tree_Protocol_2/README.md) | ✅ | [✅](days/21-Spanning_Tree_Protocol_2/lab/LAB.md) |
+| 🔀 22 | [Rapid Spanning Tree Protocol – Gyors feszítőfa-protokoll](days/22-Rapid_Spanning_Tree_Protocol/README.md) | ✅ | [✅](days/22-Rapid_Spanning_Tree_Protocol/lab/LAB.md) |
+| 🔀 23 | [EtherChannel – Portösszevonás](days/23-EtherChannel/README.md) | ✅ | [✅](days/23-EtherChannel/lab/LAB.md) |
+| 🧭 24 | [Dynamic Routing – Dinamikus routing](days/24-Dynamic_Routing/README.md) | ✅ | [✅](days/24-Dynamic_Routing/lab/LAB.md) |
+| 🧭 25 | [RIP & EIGRP – RIP és EIGRP](days/25-RIP_EIGRP/README.md) | ✅ | [✅](days/25-RIP_EIGRP/lab/LAB.md) |
+| 🧭 26 | [OSPF (Part 1) – OSPF 1.](days/26-OSPF_1/README.md) | ✅ | [✅](days/26-OSPF_1/lab/LAB.md) |
+| 🧭 27 | [OSPF (Part 2) – OSPF 2.](days/27-OSPF_2/README.md) | ✅ | [✅](days/27-OSPF_2/lab/LAB.md) |
+| 🧭 28 | [OSPF (Part 3) – OSPF 3.](days/28-OSPF_3/README.md) | ✅ | [✅](days/28-OSPF_3/lab/LAB.md) |
+| 🧭 29 | [First Hop Redundancy Protocols – Átjáró-redundancia protokollok](days/29-First_Hop_Redundancy_Protocols/README.md) | ✅ | 🔜 |
+| 🌐 30 | [TCP & UDP – TCP és UDP](days/30-TCP_UDP/README.md) | ✅ | 🔜 |
+
+</details>
+
+<details>
+<summary><b>🔜 Day 31–40</b> · IPv6, ACL, CDP/LLDP, NTP, DNS, DHCP, SNMP · Jegyzet 0/10 · Lab 0/10</summary>
+
+| Nap | Téma | Jegyzet | Lab |
+|---|---|:---:|:---:|
+| 🌐 31 | [IPv6 (Part 1) – IPv6 1.](days/31-IPv6_1/README.md) | 🔜 | 🔜 |
+| 🌐 32 | [IPv6 (Part 2) – IPv6 2.](days/32-IPv6_2/README.md) | 🔜 | 🔜 |
+| 🌐 33 | [IPv6 (Part 3) – IPv6 3.](days/33-IPv6_3/README.md) | 🔜 | 🔜 |
+| 🔒 34 | [Standard ACLs – Standard hozzáférési listák](days/34-Standard_ACLs/README.md) | 🔜 | 🔜 |
+| 🔒 35 | [Extended ACLs – Kiterjesztett hozzáférési listák](days/35-Extended_ACLs/README.md) | 🔜 | 🔜 |
+| 🔀 36 | [CDP & LLDP – CDP és LLDP](days/36-CDP_LLDP/README.md) | 🔜 | 🔜 |
+| 🛠️ 37 | [NTP – Időszinkronizálás](days/37-NTP/README.md) | 🔜 | 🔜 |
+| 🛠️ 38 | [DNS – Névfeloldás](days/38-DNS/README.md) | 🔜 | 🔜 |
+| 🛠️ 39 | [DHCP – Dinamikus címkiosztás](days/39-DHCP/README.md) | 🔜 | 🔜 |
+| 🛠️ 40 | [SNMP – Hálózatfelügyelet](days/40-SNMP/README.md) | 🔜 | 🔜 |
+
+</details>
+
+<details>
+<summary><b>🔜 Day 41–50</b> · Syslog, SSH, FTP, NAT, QoS, biztonság · Jegyzet 0/10 · Lab 0/10</summary>
+
+| Nap | Téma | Jegyzet | Lab |
+|---|---|:---:|:---:|
+| 🛠️ 41 | [Syslog – Naplózás](days/41-Syslog/README.md) | 🔜 | 🔜 |
+| 🛠️ 42 | [SSH – Biztonságos távoli elérés](days/42-SSH/README.md) | 🔜 | 🔜 |
+| 🛠️ 43 | [FTP & TFTP – Fájlátvitel](days/43-FTP_TFTP/README.md) | 🔜 | 🔜 |
+| 🛠️ 44 | [NAT (Part 1) – Címfordítás 1.](days/44-NAT_1/README.md) | 🔜 | 🔜 |
+| 🛠️ 45 | [NAT (Part 2) – Címfordítás 2.](days/45-NAT_2/README.md) | 🔜 | 🔜 |
+| 🛠️ 46 | [QoS (Part 1) – Szolgáltatásminőség 1. (Voice VLAN)](days/46-QoS_1/README.md) | 🔜 | 🔜 |
+| 🛠️ 47 | [QoS (Part 2) – Szolgáltatásminőség 2.](days/47-QoS_2/README.md) | 🔜 | 🔜 |
+| 🔒 48 | [Security Fundamentals – Biztonsági alapok](days/48-Security_Fundamentals/README.md) | 🔜 | 🔜 |
+| 🔒 49 | [Port Security – Portbiztonság](days/49-Port_Security/README.md) | 🔜 | 🔜 |
+| 🔒 50 | [DHCP Snooping – DHCP Snooping](days/50-DHCP_Snooping/README.md) | 🔜 | 🔜 |
+
+</details>
+
+<details>
+<summary><b>🔜 Day 51–63</b> · DAI, LAN/WAN, felhő, wireless, automatizálás · Jegyzet 0/13 · Lab 0/5</summary>
+
+| Nap | Téma | Jegyzet | Lab |
+|---|---|:---:|:---:|
+| 🔒 51 | [Dynamic ARP Inspection – Dinamikus ARP-ellenőrzés](days/51-Dynamic_ARP_Inspection/README.md) | 🔜 | 🔜 |
+| 🌐 52 | [LAN Architectures – LAN-architektúrák](days/52-LAN_Architectures/README.md) | 🔜 | 🔜 |
+| 🌐 53 | [WAN Architectures – WAN-architektúrák](days/53-WAN_Architectures/README.md) | 🔜 | 🔜 |
+| 🌐 54 | [Virtualization & Cloud – Virtualizáció és felhő](days/54-Virtualization_and_Cloud/README.md) | 🔜 | 🔜 |
+| 🌐 55 | [Wireless Fundamentals – Vezeték nélküli alapok](days/55-Wireless_Fundamentals/README.md) | 🔜 | ➖ |
+| 🔀 56 | [Wireless Architectures – Vezeték nélküli architektúrák](days/56-Wireless_Architectures/README.md) | 🔜 | ➖ |
+| 🔒 57 | [Wireless Security – Vezeték nélküli biztonság](days/57-Wireless_Security/README.md) | 🔜 | ➖ |
+| 🔀 58 | [Wireless Configuration – Vezeték nélküli konfiguráció](days/58-Wireless_Configuration/README.md) | 🔜 | 🔜 |
+| 🤖 59 | [Intro to Network Automation – Bevezetés a hálózatautomatizálásba](days/59-Network_Automation/README.md) | 🔜 | ➖ |
+| 🤖 60 | [JSON, XML & YAML – Adatformátumok](days/60-JSON_XML_YAML/README.md) | 🔜 | ➖ |
+| 🤖 61 | [REST APIs – REST API-k](days/61-REST_APIs/README.md) | 🔜 | ➖ |
+| 🤖 62 | [Software-Defined Networking – Szoftveresen definiált hálózatok](days/62-Software_Defined_Networking/README.md) | 🔜 | ➖ |
+| 🤖 63 | [Ansible, Puppet & Chef – Konfigurációkezelő eszközök](days/63-Ansible_Puppet_Chef/README.md) | 🔜 | ➖ |
+
+</details>
 
 **Jelmagyarázat:** ✅ kész · 🚧 folyamatban · 🔜 hamarosan · ➖ ehhez a naphoz nincs lab
 
