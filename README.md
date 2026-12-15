@@ -7,16 +7,16 @@
 **Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és Packet Tracer labok**<br>
 a [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) ingyenes CCNA kurzusára felépítve, Day 1-től Day 63-ig.
 
-![CCNA 200-301](https://img.shields.io/badge/Cisco-CCNA%20200--301-1BA0D7?logo=cisco&logoColor=white) ![Nyelv: magyar](https://img.shields.io/badge/nyelv-magyar-CE2939) ![Jegyzetek](https://img.shields.io/badge/jegyzetek-40%2F63-2ea44f) ![Labok](https://img.shields.io/badge/labok-23%2F50-8957e5) ![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-.pkt-049fd9) ![Licenc: MIT](https://img.shields.io/badge/licenc-MIT-blue) ![Utolsó commit](https://img.shields.io/github/last-commit/141SimonRiley/road-to-ccna?label=friss%C3%ADtve)
+![CCNA 200-301](https://img.shields.io/badge/Cisco-CCNA%20200--301-1BA0D7?logo=cisco&logoColor=white) ![Nyelv: magyar](https://img.shields.io/badge/nyelv-magyar-CE2939) ![Jegyzetek](https://img.shields.io/badge/jegyzetek-63%2F63-2ea44f) ![Labok](https://img.shields.io/badge/labok-23%2F50-8957e5) ![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-.pkt-049fd9) ![Licenc: MIT](https://img.shields.io/badge/licenc-MIT-blue) ![Utolsó commit](https://img.shields.io/github/last-commit/141SimonRiley/road-to-ccna?label=friss%C3%ADtve)
 
 [Haladás](#-haladás) · [Hogyan használd](#-hogyan-használd) · [Tartalom](#-tartalom) · [Felépítés](#️-felépítés) · [Források](#-hasznos-források)
 
 </div>
 
 > [!TIP]
-> **📍 Itt tartok:** ✅ utolsó kész nap: [Day 40 · SNMP – Hálózatfelügyelet](days/40-SNMP/README.md)  
-> ⏭️ következő: [Day 41 · Syslog – Naplózás](days/41-Syslog/README.md)  
-> 🧪 még hiányzó lab: Day 29–40
+> **📍 Itt tartok:** ✅ utolsó kész nap: [Day 63 · Ansible, Puppet & Chef + IaC](days/63-Ansible_Puppet_Chef/README.md)  
+> 🎉 mind a 63 nap jegyzete kész, jöhetnek a hiányzó labok és az ismétlés  
+> 🧪 még hiányzó lab: Day 29–54, 58
 
 > [!NOTE]
 > A jegyzetek a saját szavaimmal készültek, tanulási segédletként. Nem helyettesítik az eredeti kurzust, nézd meg mellé a videókat is!
@@ -29,10 +29,10 @@ a [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) ingyenes CCNA kurzus�
 
 ## 📊 Haladás
 
-**Állapot:** 🚧 Folyamatban · **40 / 63** jegyzet kész (63%) · **23 / 50** lab kész (46%)
+**Állapot:** 🚧 Folyamatban · **63 / 63** jegyzet kész (100%) · **23 / 50** lab kész (46%)
 
 ```text
-Jegyzetek  █████████████░░░░░░░   63%   40/63
+Jegyzetek  ████████████████████  100%   63/63
 Labok      █████████░░░░░░░░░░░   46%   23/50
 ```
 
@@ -40,12 +40,12 @@ Témakörönként, a CCNA 200-301 v1.1 vizsgatematika (blueprint) szerint (a nap
 
 | | Témakör | Vizsgasúly | Jegyzet | Lab | Haladás |
 |:-:|---|:-:|:-:|:-:|---|
-| 🌐 | 1.0 Network Fundamentals | 20% | 14/18 | 6/13 | `████████░░` 78% |
-| 🔀 | 2.0 Network Access | 20% | 12/14 | 10/12 | `█████████░` 86% |
+| 🌐 | 1.0 Network Fundamentals | 20% | 18/18 | 6/13 | `██████████` 100% |
+| 🔀 | 2.0 Network Access | 20% | 14/14 | 10/12 | `██████████` 100% |
 | 🧭 | 3.0 IP Connectivity | 25% | 8/8 | 7/8 | `██████████` 100% |
-| 🛠️ | 4.0 IP Services | 10% | 4/11 | 0/11 | `████░░░░░░` 36% |
-| 🔒 | 5.0 Security Fundamentals | 15% | 2/7 | 0/6 | `███░░░░░░░` 29% |
-| 🤖 | 6.0 Automation and Programmability | 10% | 0/5 | ➖ | `░░░░░░░░░░` 0% |
+| 🛠️ | 4.0 IP Services | 10% | 11/11 | 0/11 | `██████████` 100% |
+| 🔒 | 5.0 Security Fundamentals | 15% | 7/7 | 0/6 | `██████████` 100% |
+| 🤖 | 6.0 Automation and Programmability | 10% | 5/5 | ➖ | `██████████` 100% |
 
 > [!IMPORTANT]
 > **Új vizsgaverzió:** a Cisco bejelentette a **CCNA v2.0**-t (új témakörök, köztük AI és hálózatüzemeltetés). A v1.1 vizsga **2027. február 2-ig** tehető le, **2027. február 3-tól** csak a v2.0 érhető el. A kurzus és ez a jegyzet a v1.1-re épül, az alapok nagy része mindkettőben közös. Részletek: [CCNA v2.0 Exam Topics (Cisco, PDF)](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf)
@@ -149,42 +149,42 @@ Témakör jelölése: 🌐 Alapok · 🔀 Hozzáférés · 🧭 Routing · 🛠�
 
 </details>
 
-<details>
-<summary><b>🔜 Day 41–50</b> · Syslog, SSH, FTP, NAT, QoS, biztonság · Jegyzet 0/10 · Lab 0/10</summary>
+<details open>
+<summary><b>🚧 Day 41–50</b> · Syslog, SSH, FTP, NAT, QoS, biztonság · Jegyzet 10/10 · Lab 0/10</summary>
 
 | Nap | Téma | Jegyzet | Lab |
 |---|---|:---:|:---:|
-| 🛠️ 41 | [Syslog – Naplózás](days/41-Syslog/README.md) | 🔜 | 🔜 |
-| 🛠️ 42 | [SSH – Biztonságos távoli elérés](days/42-SSH/README.md) | 🔜 | 🔜 |
-| 🛠️ 43 | [FTP & TFTP – Fájlátvitel](days/43-FTP_TFTP/README.md) | 🔜 | 🔜 |
-| 🛠️ 44 | [NAT (Part 1) – Címfordítás 1.](days/44-NAT_1/README.md) | 🔜 | 🔜 |
-| 🛠️ 45 | [NAT (Part 2) – Címfordítás 2.](days/45-NAT_2/README.md) | 🔜 | 🔜 |
-| 🛠️ 46 | [QoS (Part 1) – Szolgáltatásminőség 1. (Voice VLAN)](days/46-QoS_1/README.md) | 🔜 | 🔜 |
-| 🛠️ 47 | [QoS (Part 2) – Szolgáltatásminőség 2.](days/47-QoS_2/README.md) | 🔜 | 🔜 |
-| 🔒 48 | [Security Fundamentals – Biztonsági alapok](days/48-Security_Fundamentals/README.md) | 🔜 | 🔜 |
-| 🔒 49 | [Port Security – Portbiztonság](days/49-Port_Security/README.md) | 🔜 | 🔜 |
-| 🔒 50 | [DHCP Snooping – DHCP Snooping](days/50-DHCP_Snooping/README.md) | 🔜 | 🔜 |
+| 🛠️ 41 | [Syslog – Naplózás](days/41-Syslog/README.md) | ✅ | 🔜 |
+| 🛠️ 42 | [SSH – Biztonságos távoli elérés](days/42-SSH/README.md) | ✅ | 🔜 |
+| 🛠️ 43 | [FTP & TFTP – Fájlátvitel](days/43-FTP_TFTP/README.md) | ✅ | 🔜 |
+| 🛠️ 44 | [NAT (Part 1) – Címfordítás 1.](days/44-NAT_1/README.md) | ✅ | 🔜 |
+| 🛠️ 45 | [NAT (Part 2) – Címfordítás 2.](days/45-NAT_2/README.md) | ✅ | 🔜 |
+| 🛠️ 46 | [QoS (Part 1) – Szolgáltatásminőség 1. (Voice VLAN)](days/46-QoS_1/README.md) | ✅ | 🔜 |
+| 🛠️ 47 | [QoS (Part 2) – Szolgáltatásminőség 2.](days/47-QoS_2/README.md) | ✅ | 🔜 |
+| 🔒 48 | [Security Fundamentals – Biztonsági alapok](days/48-Security_Fundamentals/README.md) | ✅ | 🔜 |
+| 🔒 49 | [Port Security – Portbiztonság](days/49-Port_Security/README.md) | ✅ | 🔜 |
+| 🔒 50 | [DHCP Snooping – DHCP Snooping](days/50-DHCP_Snooping/README.md) | ✅ | 🔜 |
 
 </details>
 
-<details>
-<summary><b>🔜 Day 51–63</b> · DAI, LAN/WAN, felhő, wireless, automatizálás · Jegyzet 0/13 · Lab 0/5</summary>
+<details open>
+<summary><b>🚧 Day 51–63</b> · DAI, LAN/WAN, felhő, wireless, automatizálás · Jegyzet 13/13 · Lab 0/5</summary>
 
 | Nap | Téma | Jegyzet | Lab |
 |---|---|:---:|:---:|
-| 🔒 51 | [Dynamic ARP Inspection – Dinamikus ARP-ellenőrzés](days/51-Dynamic_ARP_Inspection/README.md) | 🔜 | 🔜 |
-| 🌐 52 | [LAN Architectures – LAN-architektúrák](days/52-LAN_Architectures/README.md) | 🔜 | 🔜 |
-| 🌐 53 | [WAN Architectures – WAN-architektúrák](days/53-WAN_Architectures/README.md) | 🔜 | 🔜 |
-| 🌐 54 | [Virtualization & Cloud – Virtualizáció és felhő](days/54-Virtualization_and_Cloud/README.md) | 🔜 | 🔜 |
-| 🌐 55 | [Wireless Fundamentals – Vezeték nélküli alapok](days/55-Wireless_Fundamentals/README.md) | 🔜 | ➖ |
-| 🔀 56 | [Wireless Architectures – Vezeték nélküli architektúrák](days/56-Wireless_Architectures/README.md) | 🔜 | ➖ |
-| 🔒 57 | [Wireless Security – Vezeték nélküli biztonság](days/57-Wireless_Security/README.md) | 🔜 | ➖ |
-| 🔀 58 | [Wireless Configuration – Vezeték nélküli konfiguráció](days/58-Wireless_Configuration/README.md) | 🔜 | 🔜 |
-| 🤖 59 | [Intro to Network Automation – Bevezetés a hálózatautomatizálásba](days/59-Network_Automation/README.md) | 🔜 | ➖ |
-| 🤖 60 | [JSON, XML & YAML – Adatformátumok](days/60-JSON_XML_YAML/README.md) | 🔜 | ➖ |
-| 🤖 61 | [REST APIs – REST API-k](days/61-REST_APIs/README.md) | 🔜 | ➖ |
-| 🤖 62 | [Software-Defined Networking – Szoftveresen definiált hálózatok](days/62-Software_Defined_Networking/README.md) | 🔜 | ➖ |
-| 🤖 63 | [Ansible, Puppet & Chef – Konfigurációkezelő eszközök](days/63-Ansible_Puppet_Chef/README.md) | 🔜 | ➖ |
+| 🔒 51 | [Dynamic ARP Inspection – Dinamikus ARP-ellenőrzés](days/51-Dynamic_ARP_Inspection/README.md) | ✅ | 🔜 |
+| 🌐 52 | [LAN Architectures – LAN-architektúrák](days/52-LAN_Architectures/README.md) | ✅ | 🔜 |
+| 🌐 53 | [WAN Architectures – WAN-architektúrák](days/53-WAN_Architectures/README.md) | ✅ | 🔜 |
+| 🌐 54 | [Virtualization & Cloud + Containers + VRF – Virtualizáció, felhő, konténerek, VRF](days/54-Virtualization_and_Cloud/README.md) | ✅ | 🔜 |
+| 🌐 55 | [Wireless Fundamentals – Vezeték nélküli alapok](days/55-Wireless_Fundamentals/README.md) | ✅ | ➖ |
+| 🔀 56 | [Wireless Architectures – Vezeték nélküli architektúrák](days/56-Wireless_Architectures/README.md) | ✅ | ➖ |
+| 🔒 57 | [Wireless Security – Vezeték nélküli biztonság](days/57-Wireless_Security/README.md) | ✅ | ➖ |
+| 🔀 58 | [Wireless Configuration – Vezeték nélküli konfiguráció](days/58-Wireless_Configuration/README.md) | ✅ | 🔜 |
+| 🤖 59 | [Intro to Network Automation + AI & ML – Bevezetés a hálózatautomatizálásba, AI és gépi tanulás](days/59-Network_Automation/README.md) | ✅ | ➖ |
+| 🤖 60 | [JSON, XML & YAML – Adatformátumok](days/60-JSON_XML_YAML/README.md) | ✅ | ➖ |
+| 🤖 61 | [REST APIs – REST API-k](days/61-REST_APIs/README.md) | ✅ | ➖ |
+| 🤖 62 | [Software-Defined Networking – Szoftveresen definiált hálózatok](days/62-Software_Defined_Networking/README.md) | ✅ | ➖ |
+| 🤖 63 | [Ansible, Puppet & Chef + IaC (Terraform) – Konfigurációkezelő eszközök és Infrastructure as Code](days/63-Ansible_Puppet_Chef/README.md) | ✅ | ➖ |
 
 </details>
 
