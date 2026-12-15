@@ -23,6 +23,7 @@
 6. [VLAN Configuration – VLAN-ok konfigurálása](#6-vlan-configuration--vlan-ok-konfigurálása)
 7. [Network Engineer szempont – VLAN-terv és jó gyakorlatok](#7-network-engineer-szempont--vlan-terv-és-jó-gyakorlatok)
 8. [Összefoglalás – CCNA vizsgafókusz](#8-összefoglalás--ccna-vizsgafókusz)
+9. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -287,5 +288,69 @@ show mac address-table vlan 10          ← tanult MAC-ek VLAN-onként
 - Konfiguráció: `switchport mode access` → `switchport access vlan X` → `vlan X` → `name NÉV`, ellenőrzés: `show vlan brief`.
 
 > **Kapcsolódó későbbi tananyag:** Day 17 – VLANs Part 2 (trunk, 802.1Q, Router on a Stick) · Day 18 – VLANs Part 3 (native VLAN, L3 switch, SVI) · Day 19 – DTP/VTP · Day 34–35 – ACL-ek · Day 46 – Voice VLAN.
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Hány broadcast domain van egy VLAN nélküli switchen, amelyhez 10 PC csatlakozik?
+- A) 10
+- B) 1
+- C) 2
+- D) 0
+
+<details><summary>Megoldás</summary>
+
+**B) 1** – VLAN nélkül egy switch **egy broadcast domain**.
+
+</details>
+
+**2.** Mi szükséges a VLAN-ok közötti forgalomhoz?
+- A) Semmi, a switch továbbítja
+- B) Router (vagy L3 switch)
+- C) Hub
+- D) Trunk nélkül nem lehetséges
+
+<details><summary>Megoldás</summary>
+
+**B) Router (vagy L3 switch)** – A switch nem továbbít közvetlenül VLAN-ok között; **inter-VLAN routing** kell.
+
+</details>
+
+**3.** Melyik parancs rendel egy access portot a VLAN 20-hoz?
+- A) `vlan 20`
+- B) `switchport access vlan 20`
+- C) `switchport trunk vlan 20`
+- D) `interface vlan 20`
+
+<details><summary>Megoldás</summary>
+
+**B) `switchport access vlan 20`** – `switchport mode access` + **`switchport access vlan 20`**.
+
+</details>
+
+**4.** Hol tárolódnak a normal range VLAN-ok?
+- A) running-config
+- B) startup-config
+- C) flash: vlan.dat
+- D) NVRAM: vlan.cfg
+
+<details><summary>Megoldás</summary>
+
+**C) flash: vlan.dat** – A VLAN-adatbázis a flash **vlan.dat** fájljában van.
+
+</details>
+
+**5.** Melyik VLAN-ok nem törölhetők?
+- A) 1 és 1002–1005
+- B) Csak az 1
+- C) 1–10
+- D) 4094
+
+<details><summary>Megoldás</summary>
+
+**A) 1 és 1002–1005** – A **VLAN 1** és a régi technológiák **1002–1005** VLAN-jai nem törölhetők.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 16 Lab – VLANs Part 1](lab/LAB.md)

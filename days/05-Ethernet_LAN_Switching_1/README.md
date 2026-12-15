@@ -28,6 +28,7 @@
 13. [Known Unicast – Forwarding](#13-known-unicast--forwarding)
 14. [Network Engineer szempont – A MAC-tábla a gyakorlatban](#14-network-engineer-szempont--a-mac-tábla-a-gyakorlatban)
 15. [Összefoglalás – CCNA vizsgafókusz](#15-összefoglalás--ccna-vizsgafókusz)
+16. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -368,3 +369,67 @@ A tábla részletes kezelését (törlés, szűrés) a Day 6 mutatja be.
 - A dinamikus MAC-bejegyzések **5 perc** után elévülnek.
 
 > **Kapcsolódó későbbi tananyag:** Day 6 – Ethernet LAN Switching (Part 2): ARP, broadcast, MAC-tábla kezelése · Day 16–17 – VLAN · Day 20 – STP.
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Hány bit egy MAC-cím, és mit jelent az első fele?
+- A) 32 bit, hálózati rész
+- B) 48 bit, OUI (gyártóazonosító)
+- C) 64 bit, interfészazonosító
+- D) 48 bit, VLAN-azonosító
+
+<details><summary>Megoldás</summary>
+
+**B) 48 bit, OUI (gyártóazonosító)** – A MAC **48 bit** (12 hex karakter); az első 24 bit a gyártó **OUI**-ja.
+
+</details>
+
+**2.** Mi alapján **tanul** a switch MAC-címet?
+- A) A cél MAC alapján
+- B) A forrás MAC alapján
+- C) Az IP-cím alapján
+- D) A VLAN alapján
+
+<details><summary>Megoldás</summary>
+
+**B) A forrás MAC alapján** – A switch a beérkező frame **forrás** MAC-jét jegyzi fel a beérkezés portjával.
+
+</details>
+
+**3.** Mit tesz a switch egy **unknown unicast** frame-mel?
+- A) Eldobja
+- B) Visszaküldi
+- C) Minden porton kiküldi, kivéve a beérkezőt (flooding)
+- D) A routernek küldi
+
+<details><summary>Megoldás</summary>
+
+**C) Minden porton kiküldi, kivéve a beérkezőt (flooding)** – Ismeretlen cél → **flooding**; ismert cél → **forwarding** a megfelelő porton.
+
+</details>
+
+**4.** Melyik mező ellenőrzi a frame sérülését?
+- A) Preamble
+- B) Type
+- C) FCS
+- D) SFD
+
+<details><summary>Megoldás</summary>
+
+**C) FCS** – Az **FCS** (Frame Check Sequence, 4 bájt CRC) a trailerben van.
+
+</details>
+
+**5.** Mennyi ideig maradnak a dinamikus MAC-bejegyzések a táblában (Cisco alapértelmezés)?
+- A) 30 mp
+- B) 5 perc
+- C) 1 óra
+- D) Örökre
+
+<details><summary>Megoldás</summary>
+
+**B) 5 perc** – Az **aging time** alapból **300 mp (5 perc)**, inaktivitás után.
+
+</details>

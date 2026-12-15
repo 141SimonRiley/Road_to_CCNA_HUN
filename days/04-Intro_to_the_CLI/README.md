@@ -32,6 +32,7 @@
 15. [Gyakorlati példa – Alapkonfiguráció lépésről lépésre](#15-gyakorlati-példa--alapkonfiguráció-lépésről-lépésre)
 16. [Network Engineer szempont – Konfigurációkezelés](#16-network-engineer-szempont--konfigurációkezelés)
 17. [Összefoglalás – CCNA vizsgafókusz](#17-összefoglalás--ccna-vizsgafókusz)
+18. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -465,5 +466,69 @@ flowchart LR
 - A `?` és a **Tab** a legjobb barátod a CLI-ban.
 
 > **Kapcsolódó későbbi tananyag:** Day 5–6 – Ethernet LAN Switching · Day 9 – Switch Interfaces · Day 42 – SSH (VTY line, távoli elérés) · Packet Tracer labok.
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Milyen prompt jelzi a **privileged EXEC** módot?
+- A) Router>
+- B) Router#
+- C) Router(config)#
+- D) Router(config-if)#
+
+<details><summary>Megoldás</summary>
+
+**B) Router#** – `>` = user EXEC, `#` = privileged EXEC, `(config)#` = global configuration.
+
+</details>
+
+**2.** Melyik parancs menti a futó konfigurációt az indulási konfigurációba?
+- A) `copy startup-config running-config`
+- B) `write erase`
+- C) `copy running-config startup-config`
+- D) `show running-config`
+
+<details><summary>Megoldás</summary>
+
+**C) `copy running-config startup-config`** – `copy running-config startup-config` (vagy `write`, `write memory`) – a startup-config az NVRAM-ban van.
+
+</details>
+
+**3.** Ha az `enable password` és az `enable secret` is be van állítva, melyiket kéri a router?
+- A) Az enable password-öt
+- B) Az enable secret-et
+- C) Mindkettőt
+- D) Egyiket sem
+
+<details><summary>Megoldás</summary>
+
+**B) Az enable secret-et** – Az **enable secret** mindig elsőbbséget élvez (és MD5/erősebb hash-sel tárolódik).
+
+</details>
+
+**4.** Mit csinál a `service password-encryption`?
+- A) Erős titkosítással védi az összes jelszót
+- B) Type 7 (gyenge, visszafejthető) titkosítással elrejti a nyílt jelszavakat a konfigurációban
+- C) Törli a jelszavakat
+- D) Bekapcsolja az SSH-t
+
+<details><summary>Megoldás</summary>
+
+**B) Type 7 (gyenge, visszafejthető) titkosítással elrejti a nyílt jelszavakat a konfigurációban** – **Type 7** – csak a „vállon át leskelődés” ellen véd, könnyen visszafejthető.
+
+</details>
+
+**5.** Hogyan vonsz vissza egy konfigurációs parancsot?
+- A) `undo` parancs
+- B) `delete` + parancs
+- C) `no` + parancs
+- D) `cancel` parancs
+
+<details><summary>Megoldás</summary>
+
+**C) `no` + parancs** – A Cisco IOS-ben a parancs elé írt **`no`** szünteti meg a beállítást.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 4 Lab – Basic Device Security](lab/LAB.md)

@@ -24,6 +24,7 @@
 7. [Reply from PC4 to PC1 – A válasz útja](#7-reply-from-pc4-to-pc1--a-válasz-útja)
 8. [Network Engineer szempont – A teljes kép hibakereséshez](#8-network-engineer-szempont--a-teljes-kép-hibakereséshez)
 9. [Összefoglalás – CCNA vizsgafókusz](#9-összefoglalás--ccna-vizsgafókusz)
+10. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -230,5 +231,69 @@ Ha egy csomag nem ér célba, ugyanezt a láncot kell végiggondolni, rétegenk�
 - Ez a folyamat a routing, a switching és az ARP **együttes** megértésének alapja.
 
 > **Kapcsolódó későbbi tananyag:** Day 13–15 – Subnetting · Day 16–18 – VLANs (inter-VLAN routing) · Day 24 – Dynamic Routing · Day 44–45 – NAT (ahol az IP-cím is megváltozik) · Day 51 – Dynamic ARP Inspection.
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Mi változik egy csomag útja során minden hopnál?
+- A) A forrás és cél IP-cím
+- B) A forrás és cél MAC-cím
+- C) A TCP portok
+- D) Semmi
+
+<details><summary>Megoldás</summary>
+
+**B) A forrás és cél MAC-cím** – A **MAC-címek** hoponként cserélődnek; az IP-címek változatlanok (NAT nélkül).
+
+</details>
+
+**2.** PC1 egy másik hálózatban lévő PC4-nek küld. Kinek a MAC-címét kérdezi ARP-pal?
+- A) PC4-ét
+- B) A default gateway-ét
+- C) A switchét
+- D) Senkiét, broadcastként küld
+
+<details><summary>Megoldás</summary>
+
+**B) A default gateway-ét** – Más hálózat felé a frame a **default gateway**-nek megy, ezért annak a MAC-jét kell ismerni.
+
+</details>
+
+**3.** Az ARP Request milyen frame-ben utazik?
+- A) Unicast
+- B) Broadcast
+- C) Multicast
+- D) Nem Ethernet frame-ben
+
+<details><summary>Megoldás</summary>
+
+**B) Broadcast** – Az ARP Request **broadcast** (ffff.ffff.ffff).
+
+</details>
+
+**4.** Mi a forrás MAC egy frame-ben, amelyet R1 küld R2-nek?
+- A) PC1 MAC-je
+- B) R1 kimenő interfészének MAC-je
+- C) R2 MAC-je
+- D) A switch MAC-je
+
+<details><summary>Megoldás</summary>
+
+**B) R1 kimenő interfészének MAC-je** – Minden hopnál a **küldő interfész** MAC-je a forrás, a következő hop MAC-je a cél.
+
+</details>
+
+**5.** A válasz (PC4 → PC1) során kell-e újra ARP?
+- A) Mindig minden hopnál
+- B) Nem, ha a bejegyzések már bent vannak az ARP-táblákban
+- C) Csak a switcheken
+- D) Csak IPv6-nál
+
+<details><summary>Megoldás</summary>
+
+**B) Nem, ha a bejegyzések már bent vannak az ARP-táblákban** – A kérés útja során a routerek és PC-k már megtanulták a szükséges MAC-eket, így a válasznál **nem kell újra ARP**.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 12 Lab – Life of a Packet](lab/LAB.md)

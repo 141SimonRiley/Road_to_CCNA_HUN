@@ -27,6 +27,7 @@
 10. [Clearing the MAC Address Table – Törlés](#10-clearing-the-mac-address-table--törlés)
 11. [Network Engineer szempont – ARP és MAC a hibakeresésben](#11-network-engineer-szempont--arp-és-mac-a-hibakeresésben)
 12. [Összefoglalás – CCNA vizsgafókusz](#12-összefoglalás--ccna-vizsgafókusz)
+13. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -333,5 +334,69 @@ flowchart LR
 - A MAC-tábla megtekintése: `show mac address-table`, törlése: `clear mac address-table dynamic`.
 
 > **Kapcsolódó későbbi tananyag:** Day 7–8 – IPv4 Addressing · Day 11 – Routing Fundamentals (default gateway, ARP más hálózat felé) · Day 16 – VLAN (VLAN = broadcast domain).
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Mi az ARP Request cél MAC-címe?
+- A) A célgép MAC-je
+- B) ffff.ffff.ffff (broadcast)
+- C) 0000.0000.0000
+- D) A default gateway MAC-je
+
+<details><summary>Megoldás</summary>
+
+**B) ffff.ffff.ffff (broadcast)** – Az ARP Request **broadcast**, mert még nem ismerjük a cél MAC-et.
+
+</details>
+
+**2.** Milyen típusú frame az ARP Reply?
+- A) Broadcast
+- B) Multicast
+- C) Unicast
+- D) Anycast
+
+<details><summary>Megoldás</summary>
+
+**C) Unicast** – Az ARP Reply **unicast**, közvetlenül a kérdezőnek megy.
+
+</details>
+
+**3.** Melyik parancs mutatja egy Windows PC ARP-tábláját?
+- A) `show arp`
+- B) `arp -a`
+- C) `ipconfig /all`
+- D) `show mac address-table`
+
+<details><summary>Megoldás</summary>
+
+**B) `arp -a`** – Windowson **`arp -a`**; Cisco eszközön `show arp`.
+
+</details>
+
+**4.** Melyik ICMP-üzeneteket használja a ping?
+- A) Echo Request és Echo Reply
+- B) Destination Unreachable
+- C) Time Exceeded
+- D) Redirect
+
+<details><summary>Megoldás</summary>
+
+**A) Echo Request és Echo Reply** – A ping **Echo Request**-et küld és **Echo Reply**-t vár.
+
+</details>
+
+**5.** Melyik parancs törli a switch összes **dinamikus** MAC-bejegyzését?
+- A) `clear arp`
+- B) `clear mac address-table dynamic`
+- C) `no mac address-table`
+- D) `delete mac`
+
+<details><summary>Megoldás</summary>
+
+**B) `clear mac address-table dynamic`** – `clear mac address-table dynamic` (opcionálisan `address` vagy `interface` szűréssel).
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 6 Lab – Ethernet LAN Switching](lab/LAB.md)

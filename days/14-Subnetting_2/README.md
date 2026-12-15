@@ -22,6 +22,7 @@
 7. [Identify the subnet & hosts (Class B) – B osztályú gyakorlás](#7-identify-the-subnet--hosts-class-b--b-osztályú-gyakorlás)
 8. [Network Engineer szempont – Gyorsaság és ellenőrzés](#8-network-engineer-szempont--gyorsaság-és-ellenőrzés)
 9. [Összefoglalás – CCNA vizsgafókusz](#9-összefoglalás--ccna-vizsgafókusz)
+10. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -241,3 +242,67 @@ R1# show ip interface g0/0 | include Internet
 - A sebesség gyakorlással jön: **naponta gyakorolj**.
 
 > **Kapcsolódó későbbi tananyag:** Day 15 – Subnetting Part 3 (A osztály, VLSM) · Day 26–28 – OSPF (network parancs, wildcard maszk) · Day 34–35 – ACL-ek (wildcard maszk).
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Melyik alhálózatba tartozik a 192.168.5.77/27?
+- A) 192.168.5.64/27
+- B) 192.168.5.72/27
+- C) 192.168.5.32/27
+- D) 192.168.5.96/27
+
+<details><summary>Megoldás</summary>
+
+**A) 192.168.5.64/27** – /27 blokkmérete **32**: 64–95 → **192.168.5.64**, broadcast 95.
+
+</details>
+
+**2.** Mi a 172.16.45.10/20 hálózati címe?
+- A) 172.16.0.0
+- B) 172.16.32.0
+- C) 172.16.40.0
+- D) 172.16.44.0
+
+<details><summary>Megoldás</summary>
+
+**B) 172.16.32.0** – /20 → a 3. oktettben 16-os blokk: 32–47 → **172.16.32.0**.
+
+</details>
+
+**3.** Mi a 10.10.10.130/25 broadcast címe?
+- A) 10.10.10.127
+- B) 10.10.10.255
+- C) 10.10.10.128
+- D) 10.10.11.255
+
+<details><summary>Megoldás</summary>
+
+**B) 10.10.10.255** – /25 blokk 128: 128–255 → broadcast **10.10.10.255**.
+
+</details>
+
+**4.** Egy B osztályú hálózatot legalább 100 alhálózatra kell bontani. Mi a legkisebb megfelelő prefix?
+- A) /22
+- B) /23
+- C) /24
+- D) /25
+
+<details><summary>Megoldás</summary>
+
+**B) /23** – 2⁷ = 128 ≥ 100 → 7 bit kölcsön: /16 + 7 = **/23**.
+
+</details>
+
+**5.** Hány használható hoszt van egy /22-es alhálózatban?
+- A) 1022
+- B) 1024
+- C) 510
+- D) 2046
+
+<details><summary>Megoldás</summary>
+
+**A) 1022** – 2¹⁰ − 2 = **1022**.
+
+</details>

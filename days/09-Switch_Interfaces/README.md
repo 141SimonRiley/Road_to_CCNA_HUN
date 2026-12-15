@@ -26,6 +26,7 @@
 9. [Interface Errors – Interfészhibák](#9-interface-errors--interfészhibák)
 10. [Network Engineer szempont – Duplex mismatch és porthigiénia](#10-network-engineer-szempont--duplex-mismatch-és-porthigiénia)
 11. [Összefoglalás – CCNA vizsgafókusz](#11-összefoglalás--ccna-vizsgafókusz)
+12. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -364,5 +365,69 @@ FastEthernet0/2 is up, line protocol is up (connected)
 - Hibakeresésnél figyeld a **runts, giants, CRC, input/output errors, collisions** számlálókat.
 
 > **Kapcsolódó későbbi tananyag:** Day 10 – IPv4 Header · Day 16–18 – VLANs (a Vlan oszlop és a Vlan1 SVI) · Day 23 – EtherChannel · Day 49 – Port Security (err-disabled).
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Milyen állapotban vannak alapból a Cisco **switch** interfészek?
+- A) administratively down
+- B) up/up, ha kábel van bennük (nincs shutdown)
+- C) err-disabled
+- D) down/down mindig
+
+<details><summary>Megoldás</summary>
+
+**B) up/up, ha kábel van bennük (nincs shutdown)** – A switchportok alapból **nincsenek** leállítva (a routerinterfészekkel ellentétben).
+
+</details>
+
+**2.** Melyik parancs állít be egyszerre több interfészt?
+- A) `interface all`
+- B) `interface range f0/1 - 12`
+- C) `interface multiple`
+- D) `range interface`
+
+<details><summary>Megoldás</summary>
+
+**B) `interface range f0/1 - 12`** – `interface range` – pl. `interface range f0/5 - 12`.
+
+</details>
+
+**3.** Mi a CSMA/CD szerepe?
+- A) Full duplex linkeken a sebesség egyeztetése
+- B) Half duplex környezetben az ütközések érzékelése és kezelése
+- C) VLAN-ok elválasztása
+- D) Hurkok megelőzése
+
+<details><summary>Megoldás</summary>
+
+**B) Half duplex környezetben az ütközések érzékelése és kezelése** – **Half duplex** (hub) esetén ütközés lehet; a CSMA/CD figyeli és jam jel után véletlen ideig vár.
+
+</details>
+
+**4.** Ha egy switch autonegotiation-nel 100 Mbps-os, de autonegotiationt nem használó eszközhöz csatlakozik, milyen duplexet választ?
+- A) Full
+- B) Half
+- C) Auto
+- D) Nem jön létre link
+
+<details><summary>Megoldás</summary>
+
+**B) Half** – A sebességet érzékeli, de a duplexet nem: **10/100 Mbps-nál half**, 1000 Mbps felett full – ez okozhat **duplex mismatch**-et.
+
+</details>
+
+**5.** Melyik hiba jellemző a **duplex mismatch**-re a half duplex oldalon?
+- A) Giants
+- B) Late collisions
+- C) Runts
+- D) Broadcast storm
+
+<details><summary>Megoldás</summary>
+
+**B) Late collisions** – A **late collision** (512 bit után észlelt ütközés) a duplex mismatch tipikus jele.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 9 Lab – Interface Configuration](lab/LAB.md)

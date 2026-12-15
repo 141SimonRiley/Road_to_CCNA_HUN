@@ -23,6 +23,7 @@
 6. [VLSM példa – Tokyo és Toronto](#6-vlsm-példa--tokyo-és-toronto)
 7. [Network Engineer szempont – Címterv a valóságban](#7-network-engineer-szempont--címterv-a-valóságban)
 8. [Összefoglalás – CCNA vizsgafókusz](#8-összefoglalás--ccna-vizsgafókusz)
+9. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -250,5 +251,69 @@ Jeremy további gyakorlásra ajánlja a [subnettingpractice.com](https://subnett
 - A VLSM-hez **classless** routing protokoll kell (OSPF, EIGRP, RIPv2).
 
 > **Kapcsolódó későbbi tananyag:** Day 16–18 – VLANs (alhálózat VLAN-onként) · Day 24–28 – Dynamic Routing, OSPF (classless routing) · Day 31–33 – IPv6 (ahol a subnetting egyszerűbb).
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Mi a VLSM lényege?
+- A) Minden alhálózat azonos méretű
+- B) Különböző méretű alhálózatok egy címblokkon belül, az igények szerint
+- C) Csak IPv6-ban használható
+- D) Csak A osztályban
+
+<details><summary>Megoldás</summary>
+
+**B) Különböző méretű alhálózatok egy címblokkon belül, az igények szerint** – **VLSM** = Variable-Length Subnet Masks – a pazarlás csökkentése.
+
+</details>
+
+**2.** VLSM-nél milyen sorrendben osztod ki az alhálózatokat?
+- A) A legkisebbtől a legnagyobbig
+- B) A legnagyobbtól a legkisebbig
+- C) Ábécérendben
+- D) Véletlenszerűen
+
+<details><summary>Megoldás</summary>
+
+**B) A legnagyobbtól a legkisebbig** – A **legnagyobb** igénnyel kezdünk, így a blokkhatárok rendben maradnak.
+
+</details>
+
+**3.** Egy LAN-hoz 50 hoszt kell. Melyik a legkisebb megfelelő prefix?
+- A) /27
+- B) /26
+- C) /25
+- D) /24
+
+<details><summary>Megoldás</summary>
+
+**B) /26** – /26 → 62 hoszt ≥ 50; a /27 csak 30-at ad.
+
+</details>
+
+**4.** Egy P2P routerlinkhez (két cím) mely prefix a legtakarékosabb, ha nem használsz /31-et?
+- A) /29
+- B) /30
+- C) /28
+- D) /32
+
+<details><summary>Megoldás</summary>
+
+**B) /30** – **/30** → 2 használható cím.
+
+</details>
+
+**5.** Mi a 10.0.0.0/8 felosztásakor /16-os alhálózatokra az alhálózatok száma?
+- A) 16
+- B) 256
+- C) 65536
+- D) 8
+
+<details><summary>Megoldás</summary>
+
+**B) 256** – 8 bit kölcsön → 2⁸ = **256** alhálózat.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 15 Lab – VLSM](lab/LAB.md)

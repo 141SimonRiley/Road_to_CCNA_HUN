@@ -29,6 +29,7 @@
 12. [Other Versions – Modellváltozatok összehasonlítása](#12-other-versions--modellváltozatok-összehasonlítása)
 13. [Network Engineer szempont – Rétegalapú hibakeresés](#13-network-engineer-szempont--rétegalapú-hibakeresés)
 14. [Összefoglalás – CCNA vizsgafókusz](#14-összefoglalás--ccna-vizsgafókusz)
+15. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -552,5 +553,69 @@ A **Wireshark** csomagelemzőben egy elkapott keret rétegenként jelenik meg, p
 - A szakmában és a vizsgán a „Layer X” kifejezés az **OSI-számozást** jelenti.
 
 > **Kapcsolódó későbbi tananyag:** Day 4 – Intro to the CLI · Ethernet LAN Switching (Day 5–6) · IPv4 Addressing (Day 7–) · TCP & UDP.
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Melyik OSI-réteg felelős a **logikai címzésért és a routingért**?
+- A) Layer 2 – Data Link
+- B) Layer 3 – Network
+- C) Layer 4 – Transport
+- D) Layer 7 – Application
+
+<details><summary>Megoldás</summary>
+
+**B) Layer 3 – Network** – A **Network** réteg (L3) az IP-címzés és a routing helye.
+
+</details>
+
+**2.** Mi a PDU neve a **Transport** rétegben (TCP esetén)?
+- A) Frame
+- B) Packet
+- C) Segment
+- D) Bit
+
+<details><summary>Megoldás</summary>
+
+**C) Segment** – L4: **segment** (UDP-nél datagram), L3: packet, L2: frame, L1: bit.
+
+</details>
+
+**3.** Mit jelent az **encapsulation**?
+- A) Az adatok titkosítása
+- B) Fejlécek (és trailer) hozzáadása az adathoz, rétegről rétegre lefelé haladva
+- C) Az adatok tömörítése
+- D) A fejlécek eltávolítása
+
+<details><summary>Megoldás</summary>
+
+**B) Fejlécek (és trailer) hozzáadása az adathoz, rétegről rétegre lefelé haladva** – Küldéskor minden réteg hozzáteszi a saját fejlécét (**encapsulation**); fogadáskor eltávolítja (**de-encapsulation**).
+
+</details>
+
+**4.** Melyik az OSI-modell helyes sorrendje L7-től L1-ig?
+- A) Application, Presentation, Session, Transport, Network, Data Link, Physical
+- B) Application, Session, Presentation, Transport, Network, Data Link, Physical
+- C) Application, Transport, Session, Presentation, Network, Physical, Data Link
+- D) Application, Presentation, Transport, Session, Network, Data Link, Physical
+
+<details><summary>Megoldás</summary>
+
+**A) Application, Presentation, Session, Transport, Network, Data Link, Physical** – Mnemonik: **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
+
+</details>
+
+**5.** Melyik a **same-layer interaction**?
+- A) Egy réteg szolgáltatást nyújt a felette lévőnek ugyanazon a gépen
+- B) Két gépen ugyanaz a réteg a fejlécen keresztül „kommunikál” egymással
+- C) A fizikai kábelen áramló bitek
+- D) A router és a switch kapcsolata
+
+<details><summary>Megoldás</summary>
+
+**B) Két gépen ugyanaz a réteg a fejlécen keresztül „kommunikál” egymással** – **Same-layer:** ugyanaz a réteg két eszközön (pl. TCP–TCP). **Adjacent-layer:** szomszédos rétegek egy eszközön belül.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 3 Lab – OSI Model](lab/LAB.md)

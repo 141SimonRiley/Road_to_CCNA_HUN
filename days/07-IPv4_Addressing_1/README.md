@@ -27,6 +27,7 @@
 12. [Broadcast Address – Szórási cím](#12-broadcast-address--szórási-cím)
 13. [Network Engineer szempont – Gyors fejszámolás](#13-network-engineer-szempont--gyors-fejszámolás)
 14. [Összefoglalás – CCNA vizsgafókusz](#14-összefoglalás--ccna-vizsgafókusz)
+15. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -347,3 +348,67 @@ Gyakorló feladat:
 - A **hálózati cím** (csupa 0) és a **broadcast cím** (csupa 1) **nem** adható ki eszköznek.
 
 > **Kapcsolódó későbbi tananyag:** Day 8 – IPv4 Addressing (Part 2): max hosztszám, első/utolsó használható cím, IP-konfiguráció Cisco interfészen · Day 11 – Routing Fundamentals · Day 13–15 – Subnetting.
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Mennyi a 11000000 bináris szám decimálisan?
+- A) 128
+- B) 192
+- C) 224
+- D) 160
+
+<details><summary>Megoldás</summary>
+
+**B) 192** – 128 + 64 = **192**.
+
+</details>
+
+**2.** Melyik osztályba tartozik a 172.20.5.1 cím?
+- A) A
+- B) B
+- C) C
+- D) D
+
+<details><summary>Megoldás</summary>
+
+**B) B** – **B osztály:** első oktett 128–191 (alapmaszk /16).
+
+</details>
+
+**3.** Mi a 10.0.0.0/8-as tartomány alapértelmezett maszkja decimálisan?
+- A) 255.255.255.0
+- B) 255.255.0.0
+- C) 255.0.0.0
+- D) 255.255.255.255
+
+<details><summary>Megoldás</summary>
+
+**C) 255.0.0.0** – /8 = **255.0.0.0** (A osztály).
+
+</details>
+
+**4.** Melyik tartomány a **loopback** címeké?
+- A) 127.0.0.0/8
+- B) 169.254.0.0/16
+- C) 10.0.0.0/8
+- D) 224.0.0.0/4
+
+<details><summary>Megoldás</summary>
+
+**A) 127.0.0.0/8** – **127.0.0.0 – 127.255.255.255**, saját magunk tesztelésére.
+
+</details>
+
+**5.** Mi a 192.168.10.0/24 hálózat **broadcast** címe?
+- A) 192.168.10.0
+- B) 192.168.10.1
+- C) 192.168.10.254
+- D) 192.168.10.255
+
+<details><summary>Megoldás</summary>
+
+**D) 192.168.10.255** – Csupa 1 a hoszt részben: **192.168.10.255**.
+
+</details>

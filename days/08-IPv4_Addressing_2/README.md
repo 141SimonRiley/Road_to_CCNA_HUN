@@ -25,6 +25,7 @@
 8. [Gyakorlati példa – Router interfészek konfigurálása](#8-gyakorlati-példa--router-interfészek-konfigurálása)
 9. [Network Engineer szempont – Interfész-dokumentáció és ellenőrzés](#9-network-engineer-szempont--interfész-dokumentáció-és-ellenőrzés)
 10. [Összefoglalás – CCNA vizsgafókusz](#10-összefoglalás--ccna-vizsgafókusz)
+11. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -328,5 +329,69 @@ show running-config interface <if>   ← az interfész konfigurációja
 - A **description** nem befolyásolja a működést, de a dokumentáció és a hibakeresés alapja.
 
 > **Kapcsolódó későbbi tananyag:** Day 9 – Switch Interfaces (speed, duplex, hibaszámlálók) · Day 10 – IPv4 Header · Day 11 – Routing Fundamentals · Day 13–15 – Subnetting.
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Hány használható hosztcím van egy /24-es hálózatban?
+- A) 256
+- B) 255
+- C) 254
+- D) 252
+
+<details><summary>Megoldás</summary>
+
+**C) 254** – 2⁸ − 2 = **254** (hálózati és broadcast cím levonva).
+
+</details>
+
+**2.** Mi az első használható cím a 172.16.0.0/16 hálózatban?
+- A) 172.16.0.0
+- B) 172.16.0.1
+- C) 172.16.1.0
+- D) 172.16.255.254
+
+<details><summary>Megoldás</summary>
+
+**B) 172.16.0.1** – Hálózati cím + 1 = **172.16.0.1**.
+
+</details>
+
+**3.** Mit jelent a `show ip interface brief` kimenetében az **administratively down** állapot?
+- A) Kábelhiba
+- B) Az interfész `shutdown` paranccsal le van tiltva
+- C) Duplex hiba
+- D) Nincs IP-cím
+
+<details><summary>Megoldás</summary>
+
+**B) Az interfész `shutdown` paranccsal le van tiltva** – A routerinterfészek alapból **shutdown** állapotban vannak → `no shutdown` kell.
+
+</details>
+
+**4.** Melyik paranccsal adsz IP-címet egy routerinterfésznek?
+- A) `ip address 10.0.0.1/24`
+- B) `ip address 10.0.0.1 255.255.255.0`
+- C) `set ip 10.0.0.1`
+- D) `ipv4 10.0.0.1 /24`
+
+<details><summary>Megoldás</summary>
+
+**B) `ip address 10.0.0.1 255.255.255.0`** – Cisco IOS-ben a maszkot **pontozott decimális** formában kell megadni.
+
+</details>
+
+**5.** Mire szolgál a `description` parancs egy interfészen?
+- A) Bekapcsolja az interfészt
+- B) Szöveges leírást ad az interfészhez dokumentációs céllal
+- C) Beállítja a sebességet
+- D) Elnevezi az eszközt
+
+<details><summary>Megoldás</summary>
+
+**B) Szöveges leírást ad az interfészhez dokumentációs céllal** – A **description** csak dokumentáció (pl. `## to SW1 ##`), látszik a `show interfaces description`-ben.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 8 Lab – IPv4 Addresses](lab/LAB.md)

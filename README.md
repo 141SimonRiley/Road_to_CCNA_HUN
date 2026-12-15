@@ -11,10 +11,10 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 
 ## Tartalom
 
-**Állapot:** 🚧 Folyamatban · **16 / 63** nap kész (25%)
+**Állapot:** 🚧 Folyamatban · **21 / 63** nap kész (33%)
 
 ```text
-█████░░░░░░░░░░░░░░░  25%
+███████░░░░░░░░░░░░░  33%
 ```
 
 | Nap | Téma | Jegyzet | Lab |
@@ -35,11 +35,11 @@ Magyar nyelvű CCNA (200-301) jegyzetek, ábrák és labok, a [Jeremy's IT Lab](
 | Day 14 | [Subnetting (Part 2) – Alhálózatokra bontás 2.](days/14-Subnetting_2/README.md) | ✅ | ➖ |
 | Day 15 | [Subnetting (Part 3 – VLSM) – Alhálózatokra bontás 3. – VLSM](days/15-Subnetting_3_VLSM/README.md) | ✅ | [✅](days/15-Subnetting_3_VLSM/lab/LAB.md) |
 | Day 16 | [VLANs (Part 1) – VLAN-ok 1.](days/16-VLANs_1/README.md) | ✅ | [✅](days/16-VLANs_1/lab/LAB.md) |
-| Day 17 | [VLANs (Part 2) – VLAN-ok 2.](days/17-VLANs_2/README.md) | 🔜 | 🔜 |
-| Day 18 | [VLANs (Part 3) – VLAN-ok 3.](days/18-VLANs_3/README.md) | 🔜 | 🔜 |
-| Day 19 | [DTP / VTP – DTP és VTP](days/19-DTP_VTP/README.md) | 🔜 | 🔜 |
-| Day 20 | [Spanning Tree Protocol (Part 1) – Feszítőfa-protokoll 1.](days/20-Spanning_Tree_Protocol_1/README.md) | 🔜 | 🔜 |
-| Day 21 | [Spanning Tree Protocol (Part 2) – Feszítőfa-protokoll 2.](days/21-Spanning_Tree_Protocol_2/README.md) | 🔜 | 🔜 |
+| Day 17 | [VLANs (Part 2) – VLAN-ok 2.](days/17-VLANs_2/README.md) | ✅ | 🔜 |
+| Day 18 | [VLANs (Part 3) – VLAN-ok 3.](days/18-VLANs_3/README.md) | ✅ | 🔜 |
+| Day 19 | [DTP / VTP – DTP és VTP](days/19-DTP_VTP/README.md) | ✅ | 🔜 |
+| Day 20 | [Spanning Tree Protocol (Part 1) – Feszítőfa-protokoll 1.](days/20-Spanning_Tree_Protocol_1/README.md) | ✅ | 🔜 |
+| Day 21 | [Spanning Tree Protocol (Part 2) – Feszítőfa-protokoll 2.](days/21-Spanning_Tree_Protocol_2/README.md) | ✅ | 🔜 |
 | Day 22 | [Rapid Spanning Tree Protocol – Gyors feszítőfa-protokoll](days/22-Rapid_Spanning_Tree_Protocol/README.md) | 🔜 | 🔜 |
 | Day 23 | [EtherChannel – Portösszevonás](days/23-EtherChannel/README.md) | 🔜 | 🔜 |
 | Day 24 | [Dynamic Routing – Dinamikus routing](days/24-Dynamic_Routing/README.md) | 🔜 | 🔜 |

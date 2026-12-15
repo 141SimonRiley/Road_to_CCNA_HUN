@@ -21,6 +21,7 @@
 8. [Tűzfalak](#8-firewalls--tűzfalak)
 9. [A hálózati eszközök együttes működése](#9-a-hálózati-eszközök-együttes-működése)
 10. [Összefoglalás](#10-összefoglalás--ccna-vizsgafókusz)
+11. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -354,5 +355,69 @@ A valós vállalati infrastruktúrák ennél összetettebbek lehetnek, és egyet
 - Az IDS felismeri a támadásokat, az IPS aktívan blokkolni is képes azokat.
 
 > **Kapcsolódó későbbi tananyag:** Day 2 – Interfaces and Cables · Day 3 – OSI Model & TCP/IP · Ethernet LAN Switching (Day 5–6) · Routing Fundamentals (Day 11).
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Melyik eszköz továbbít forgalmat **különböző hálózatok** között, IP-cím alapján?
+- A) Switch
+- B) Router
+- C) Hub
+- D) Access point
+
+<details><summary>Megoldás</summary>
+
+**B) Router** – A **router** köti össze a hálózatokat (L3); a switch egy LAN-on belül kapcsol.
+
+</details>
+
+**2.** Melyik eszköz köti össze a végeszközöket **ugyanazon a LAN-on** belül, és jellemzően nagy portszámú?
+- A) Router
+- B) Firewall
+- C) Switch
+- D) Szerver
+
+<details><summary>Megoldás</summary>
+
+**C) Switch** – A **switch** sok porttal rendelkezik, és a LAN-on belül továbbít.
+
+</details>
+
+**3.** Mi a **kliens** szerepe a kliens–szerver modellben?
+- A) Szolgáltatást nyújt más eszközöknek
+- B) Szolgáltatást kér egy másik eszköztől
+- C) Hálózatokat köt össze
+- D) Forgalmat szűr
+
+<details><summary>Megoldás</summary>
+
+**B) Szolgáltatást kér egy másik eszköztől** – A kliens **kér**, a szerver **kiszolgál** – ugyanaz a gép lehet egyszerre mindkettő.
+
+</details>
+
+**4.** Mi a különbség az IDS és az IPS között?
+- A) Nincs különbség
+- B) Az IDS csak felismeri és riaszt, az IPS aktívan blokkol is
+- C) Az IPS csak riaszt, az IDS blokkol
+- D) Az IDS a routeren, az IPS a switchen fut
+
+<details><summary>Megoldás</summary>
+
+**B) Az IDS csak felismeri és riaszt, az IPS aktívan blokkol is** – Az **IDS** (Detection) felismer és jelez, az **IPS** (Prevention) meg is akadályozza a támadást.
+
+</details>
+
+**5.** Mit jelent a **Next-Generation Firewall** (NGFW)?
+- A) Csak port és IP alapján szűrő tűzfal
+- B) Fejlettebb tűzfal: alkalmazásfelismerés, IPS, mélyebb csomagvizsgálat
+- C) Vezeték nélküli tűzfal
+- D) Szoftveres router
+
+<details><summary>Megoldás</summary>
+
+**B) Fejlettebb tűzfal: alkalmazásfelismerés, IPS, mélyebb csomagvizsgálat** – Az **NGFW** a hagyományos szűrésen túl alkalmazásszintű felismerést és behatolásvédelmet is végez.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 1 Lab – Packet Tracer Introduction](lab/LAB.md)

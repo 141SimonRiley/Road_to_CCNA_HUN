@@ -32,6 +32,7 @@
 15. [UTP vs. Fiber – Réz és optika összehasonlítása](#15-utp-vs-fiber--réz-és-optika-összehasonlítása)
 16. [Network Engineer szempont – Fizikai hibakeresés](#16-network-engineer-szempont--fizikai-hibakeresés)
 17. [Összefoglalás – CCNA vizsgafókusz](#17-összefoglalás--ccna-vizsgafókusz)
+18. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -617,5 +618,69 @@ Switch# show interfaces transceiver
 - Hibakeresést mindig a **fizikai réteggel** kezdj.
 
 > **Kapcsolódó későbbi tananyag:** Day 3 – OSI Model & TCP/IP · Day 4 – Intro to the CLI · Ethernet LAN Switching (Day 5–6) · Switch Interfaces (Day 9) · Power over Ethernet.
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Mit jelent az **1000BASE-T** szabványban a „T”?
+- A) Optikai kábel
+- B) Csavart érpáras (twisted pair) rézkábel
+- C) Token Ring
+- D) Koaxiális kábel
+
+<details><summary>Megoldás</summary>
+
+**B) Csavart érpáras (twisted pair) rézkábel** – A **T** = twisted pair (UTP); az 1000 = 1000 Mbps, a BASE = baseband.
+
+</details>
+
+**2.** Mely érpárakat használja a 10BASE-T és a 100BASE-TX?
+- A) Mind a 4 érpárt
+- B) 1-2 és 3-6 tűket (2 érpár)
+- C) Csak az 1-2 tűket
+- D) 4-5 és 7-8 tűket
+
+<details><summary>Megoldás</summary>
+
+**B) 1-2 és 3-6 tűket (2 érpár)** – A 10/100 Mbps-os szabványok **2 érpárt** (1-2, 3-6) használnak; a gigabites már mind a **4**-et.
+
+</details>
+
+**3.** Mit küld a PC az 1-es és 2-es tűn (10/100 Mbps)?
+- A) Fogad (RX)
+- B) Küld (TX)
+- C) Áramellátás
+- D) Semmit
+
+<details><summary>Megoldás</summary>
+
+**B) Küld (TX)** – A **PC és a router** az 1-2-n **küld**, a 3-6-on fogad; a **switch** fordítva – ezért egyenes kábel kell közéjük.
+
+</details>
+
+**4.** Melyik kapcsolathoz kellett hagyományosan **keresztkábel** (crossover)?
+- A) PC – switch
+- B) Router – switch
+- C) Switch – switch
+- D) PC – hub
+
+<details><summary>Megoldás</summary>
+
+**C) Switch – switch** – **Azonos típusú** eszközök (switch–switch, PC–PC, router–router, PC–router) közé crossover kell – ma az **Auto MDI-X** ezt megoldja.
+
+</details>
+
+**5.** Melyik optikai szálat használják **nagy távolságra**, keskeny maggal és lézerrel?
+- A) Multimode
+- B) Single-mode
+- C) UTP Cat6
+- D) Koax
+
+<details><summary>Megoldás</summary>
+
+**B) Single-mode** – A **single-mode** szál magja keskenyebb, lézerrel kilométereket is áthidal; a multimode rövidebb távra, LED/VCSEL-lel.
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 2 Lab – Connecting Devices](lab/LAB.md)

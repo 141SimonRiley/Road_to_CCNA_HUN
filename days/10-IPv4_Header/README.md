@@ -24,6 +24,7 @@
 9. [Header Checksum, Source/Destination, Options](#9-header-checksum-sourcedestination-options)
 10. [Wireshark Packet Capture – Csomagelemzés](#10-wireshark-packet-capture--csomagelemzés)
 11. [Összefoglalás – CCNA vizsgafókusz](#11-összefoglalás--ccna-vizsgafókusz)
+12. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -279,3 +280,67 @@ Internet Protocol Version 4, Src: 192.168.1.10, Dst: 8.8.8.8
 - A **DSCP** a QoS alapja; az IP-címek az út során változatlanok, a MAC-címek hoponként cserélődnek.
 
 > **Kapcsolódó későbbi tananyag:** Day 11 – Routing Fundamentals · Day 12 – Life of a Packet · Day 26–28 – OSPF (Protocol 89) · Day 30 – TCP & UDP · Day 31–33 – IPv6 · Day 46–47 – QoS (DSCP).
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Mekkora az IPv4-fejléc minimális mérete?
+- A) 8 bájt
+- B) 20 bájt
+- C) 40 bájt
+- D) 60 bájt
+
+<details><summary>Megoldás</summary>
+
+**B) 20 bájt** – Minimum **20 bájt** (IHL = 5), maximum 60 bájt opciókkal.
+
+</details>
+
+**2.** Mire szolgál a **TTL** mező?
+- A) A csomag prioritását jelzi
+- B) Megakadályozza, hogy a csomag végtelenül keringjen; minden router csökkenti 1-gyel
+- C) A fragmentációt jelzi
+- D) A fejléc hosszát adja meg
+
+<details><summary>Megoldás</summary>
+
+**B) Megakadályozza, hogy a csomag végtelenül keringjen; minden router csökkenti 1-gyel** – Ha a TTL eléri a 0-t, a router eldobja a csomagot (és ICMP Time Exceeded-et küld).
+
+</details>
+
+**3.** Melyik **Protocol** mezőérték jelöli a TCP-t?
+- A) 1
+- B) 6
+- C) 17
+- D) 89
+
+<details><summary>Megoldás</summary>
+
+**B) 6** – 1 = ICMP, **6 = TCP**, 17 = UDP, 89 = OSPF.
+
+</details>
+
+**4.** Melyik mező(k) a fragmentációhoz kapcsolódnak?
+- A) DSCP és ECN
+- B) Identification, Flags, Fragment Offset
+- C) TTL és Protocol
+- D) Version és IHL
+
+<details><summary>Megoldás</summary>
+
+**B) Identification, Flags, Fragment Offset** – Az **Identification, Flags (DF, MF), Fragment Offset** mezők írják le a darabokat.
+
+</details>
+
+**5.** Melyik mező alapján történik a **QoS** jelölés az IPv4-fejlécben?
+- A) TTL
+- B) DSCP
+- C) Total Length
+- D) Header Checksum
+
+<details><summary>Megoldás</summary>
+
+**B) DSCP** – A **DSCP** (6 bit) a forgalom prioritását jelöli (Day 46–47).
+
+</details>

@@ -23,6 +23,7 @@
 8. [Subnetting Scenario – Alhálózatokra bontás a gyakorlatban](#8-subnetting-scenario--alhálózatokra-bontás-a-gyakorlatban)
 9. [Network Engineer szempont – Címtervezés](#9-network-engineer-szempont--címtervezés)
 10. [Összefoglalás – CCNA vizsgafókusz](#10-összefoglalás--ccna-vizsgafókusz)
+11. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -267,3 +268,67 @@ Hálózat: **192.168.255.0/24**, 5 LAN, egyenként 20 hoszt + 2 P2P link. Melyik
 - A C osztályú maszktáblázatot (/24–/32) **fejből** kell tudni.
 
 > **Kapcsolódó későbbi tananyag:** Day 14 – Subnetting Part 2 (B osztály, gyors módszer) · Day 15 – VLSM · Day 16 – VLANs (alhálózat VLAN-onként) · Day 26 – OSPF (loopback /32).
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Hány használható hosztcím van egy /27-es alhálózatban?
+- A) 32
+- B) 30
+- C) 28
+- D) 14
+
+<details><summary>Megoldás</summary>
+
+**B) 30** – 2⁵ − 2 = **30**.
+
+</details>
+
+**2.** Mire használható a /31 prefix?
+- A) LAN-okra
+- B) Point-to-point linkekre (RFC 3021) – 2 cím, nincs hálózati és broadcast
+- C) Egyetlen hosztra
+- D) Nem használható
+
+<details><summary>Megoldás</summary>
+
+**B) Point-to-point linkekre (RFC 3021) – 2 cím, nincs hálózati és broadcast** – A **/31** P2P linken mindkét címet felhasználja.
+
+</details>
+
+**3.** Mi a /26 maszk pontozott decimálisan?
+- A) 255.255.255.128
+- B) 255.255.255.192
+- C) 255.255.255.224
+- D) 255.255.255.240
+
+<details><summary>Megoldás</summary>
+
+**B) 255.255.255.192** – /26 = **255.255.255.192**.
+
+</details>
+
+**4.** Mit jelent a CIDR?
+- A) Classful címzés
+- B) Classless Inter-Domain Routing – osztályfüggetlen prefixhosszok
+- C) Cisco protokoll
+- D) DHCP-változat
+
+<details><summary>Megoldás</summary>
+
+**B) Classless Inter-Domain Routing – osztályfüggetlen prefixhosszok** – A **CIDR** megszüntette a merev A/B/C osztályokat, tetszőleges prefixhosszt enged.
+
+</details>
+
+**5.** Egy 192.168.1.0/24 hálózatot 4 egyenlő alhálózatra bontasz. Mi lesz a prefix?
+- A) /25
+- B) /26
+- C) /27
+- D) /28
+
+<details><summary>Megoldás</summary>
+
+**B) /26** – 4 alhálózathoz **2 bit** kell → /24 + 2 = **/26**.
+
+</details>

@@ -33,6 +33,7 @@
 9. [Default Route – Alapértelmezett útvonal](#9-default-route--alapértelmezett-útvonal)
 10. [Network Engineer szempont – Mikor statikus routing?](#10-network-engineer-szempont--mikor-statikus-routing)
 11. [Összefoglalás – CCNA vizsgafókusz](#11-összefoglalás--ccna-vizsgafókusz)
+12. [Quiz – Ellenőrző kérdések](#quiz--ellenőrző-kérdések)
 
 ---
 
@@ -369,5 +370,69 @@ show ip interface brief       ← up/up-e a kimenő interfész
 - A **default route** `0.0.0.0/0`, a táblában `S*`, és a *Gateway of last resort* mutatja.
 
 > **Kapcsolódó későbbi tananyag:** Day 12 – Life of a Packet · Day 13–15 – Subnetting · Day 24 – Dynamic Routing (AD, metric, floating static) · Day 26–28 – OSPF · Day 29 – FHRP (redundáns default gateway).
+
+---
+
+## Quiz – Ellenőrző kérdések
+
+**1.** Két route illeszkedik a célra: 10.0.0.0/8 és 10.1.1.0/24. Melyiket választja a router?
+- A) 10.0.0.0/8
+- B) 10.1.1.0/24
+- C) Mindkettőn terheléselosztással
+- D) A régebbit
+
+<details><summary>Megoldás</summary>
+
+**B) 10.1.1.0/24** – **Longest prefix match:** a leghosszabb (legspecifikusabb) prefix nyer.
+
+</details>
+
+**2.** Milyen kód jelöli a routing táblában a **local** route-ot?
+- A) C
+- B) L
+- C) S
+- D) S*
+
+<details><summary>Megoldás</summary>
+
+**B) L** – **L** = local (/32 a saját interfészcímre), **C** = connected, **S** = static, **S*** = default static.
+
+</details>
+
+**3.** Melyik egy helyes statikus route parancs?
+- A) `ip route 192.168.2.0/24 10.0.0.2`
+- B) `ip route 192.168.2.0 255.255.255.0 10.0.0.2`
+- C) `route add 192.168.2.0 10.0.0.2`
+- D) `static 192.168.2.0 255.255.255.0`
+
+<details><summary>Megoldás</summary>
+
+**B) `ip route 192.168.2.0 255.255.255.0 10.0.0.2`** – Formátum: `ip route <hálózat> <maszk> <next-hop | kimenő interfész>`.
+
+</details>
+
+**4.** Mi a default route?
+- A) 0.0.0.0/0, a legkevésbé specifikus útvonal, ha semmi más nem illeszkedik
+- B) 255.255.255.255/32
+- C) A connected route-ok összessége
+- D) A loopback cím
+
+<details><summary>Megoldás</summary>
+
+**B) 255.255.255.255/32** – **0.0.0.0/0** – „gateway of last resort”.
+
+</details>
+
+**5.** Mi történik, ha a router nem talál illeszkedő route-ot (és nincs default route)?
+- A) Floodolja a csomagot
+- B) Eldobja
+- C) Visszaküldi a forrásnak változatlanul
+- D) Broadcastként küldi
+
+<details><summary>Megoldás</summary>
+
+**B) Eldobja** – A router **eldobja** a csomagot (a switchekkel ellentétben nem floodol).
+
+</details>
 
 > 🧪 **Gyakorold:** [Day 11 Labs – Configuring & Troubleshooting Static Routes](lab/LAB.md)
